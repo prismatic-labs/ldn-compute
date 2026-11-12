@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(gh workflow run deploy.yml -R prismatic-labs/ldn-compute --ref main)",
-      "Bash(gh workflow enable deploy.yml -R prismatic-labs/ldn-compute)"
-    ]
-  }
-}
