@@ -1,3 +1,32 @@
+## 2026-11-12: November review and full re-review (every record now checked within 38 days)
+
+### Full re-review of the 70 records older than 90 days
+
+Each record's status and figures were checked against the operator's current page or the latest planning or press source, and every source link was tested. Operating total after the whole review: **924.4 MW** (980.1 MW before it).
+
+- **Vantage London I split in two.** Only the first of its two buildings (LHR11) is complete; the 55 MW Vantage states is for the finished campus. Following the October rule (count what is running today), each building now carries an estimated half, 27.5 MW, until Vantage publishes building figures. The second building (LHR12) is a new `proposed` / `under_construction` record. Operating total −27.5 MW.
+- **Global Switch London South** `consented` → `under_construction`: construction is under way, with completion in 2029.
+- **Figures updated to current operator pages:** VIRTUS LONDON7 28 → 32.5 MW (consistent with the 112.5 MW Stockley total), LONDON11 13 → 13.3 MW, LONDON4 27 → 26.6 MW; CyrusOne LON1 8.72 → 9 MW, LON2 13.92 → 14 MW, LON6 90 → 108 MW (in development); NTT Hemel 2 6.2 → 5.8 MW (operator page replaces a secondary figure). Grid supplies added for CyrusOne LON3 (15 MVA), LON4 (27 MVA) and Serverfarm LON1 (18 MVA); MVA is never summed as MW.
+- **Sources repaired:** Digital Realty Docklands (dead link, 404) now cites the operator's London list, which names LHR19 Cloud House and LHR20 227 Marsh Wall; NTT pages moved to nttdata.com; Vantage's London I and II pages now redirect to a generic list, replaced with the September 2025 release; VIRTUS Stockley halls now cite the Stockley Park page.
+- **Notes added:** Equinix LD14 had no announced opening by 12 November despite a reported September completion; LD13x size disputed between aggregators (9 vs 17 MW); NTT Hemel 1 absent from NTT's current London list; NTT Hemel 4 page still in the future tense; Ark Elstree planning application reported January 2026 (ready for service 2029); no Havering LDO adoption decision yet; no High Court challenge to Truman reported.
+- **Checked, no change:** the remaining VIRTUS, Equinix, Telehouse, Iron Mountain, Kao, Digital Realty, GTR GB One, Google Waltham Cross, Pulsant Croydon, Netwise and pipeline records.
+- **Watchlist:** Digital Realty LHR13 (Chessington), LHR17 (West Drayton) and the Hanbury Street LON2 / LON3 blocks added to "Not yet on the map".
+
+### November review
+
+- **Correction: VIRTUS LONDON19 is not operating.** VIRTUS announced it on 30 June 2026 as a new 32.5 MW (IT) building, consented under the Slough Trading Estate Simplified Planning Zone, with construction still to start. It had been listed as `operating` because the campus page gives its megawatts without a status. Now `proposed` / `consented`, which takes 32.5 MW off the operating total (980.1 → 947.6 MW).
+- **Colt DCS Hayes expansion** `proposed` → `approved`: Hillingdon's live page for hybrid application 78343/APP/2025/719 shows it approved on 29 October 2025. Enabling works were approved in June 2026. Both Colt pins moved about 2 km east to the campus postcodes (UB4 0JZ and UB4 0RH).
+- **Bidder Street** was out of date since 2024: Newham's committee resolved unanimously to approve it on 15 October 2024. Developer (sineQN with Legal & General and Goldacre) and size (about 80 MW, architect; DCD reported 77 MW) added; `operational_reality` now `consented`. Status stays `in_planning` until the decision notice is checked.
+- **Manor Farm:** Tritax reported on 27 July 2026 that the six-week judicial review period concluded in its favour, with a pre-let in solicitors' hands. Tritax now calls it a 107 MW data centre without saying what that measures; logged as a claim, and the map keeps the decision documents' ~72 MW IT.
+- **Southall (CyrusOne LON7):** the Ealing portal now shows "Awaiting Legal Agreement" (draft decision dated 2 September 2026). Still `in_planning`. Start in early 2027 and the council's statement that power will not come from the local grid added as claims.
+- **Premier Park:** reference 25/0196/FUMOPDC added; committee date corrected to 26 February 2026 (Pure DC's announcement was 25 March); PUE 1.15 and up to 12 MW of heat export added from the committee report; SEGRO's July update (talks with two hyperscalers) added.
+- **Thurrock:** still awaiting decision; validation date, campaign figures and Google's response (Big Issue, August 2026) added.
+- **Ada Docklands, Kao KLON-03:** McLaren contract and end-2028 occupation target; Kao's 22 MW Nebius deal at KLON-03 (larger than the 17.6 MW Kao lists for the building, unexplained).
+- **New sites:** Amazon (AWS) Ridgeway, Iver (councillors approved 28 September 2026; 27 generators; no MW published); Heathrow Estate, Cranford (Hounslow committee 6 August 2026; 48 MW IT, 80 MVA); SEGRO 200 and 210 Bath Road, Slough (approved 29 May 2024; no MW published); Charlton Stone Foundries, Greenwich (EIA scoping, up to 180 MW). All held at `proposed` until a lasting portal page is linked.
+- **Watchlist:** Orbital Data Centres at M25 junction 24 (about 150 MW, pre-application) added to "Not yet on the map".
+- **Context page:** the GLA's Buro Happold study (99 operational sites and about 1 GW in Greater London, November 2025) set beside this map's own count; Ofgem's grid-queue proposals; the draft London Plan data-centre policy and the draft National Policy Statement (100 MW IT threshold).
+- **Staleness banner:** the deploy workflow now also runs weekly, because the banner is computed at build time and had not appeared since the last push.
+
 ## 2026-10-06 — Audit corrections (evidence basis, MVA, borough reload)
 
 - **Operating total rebuilt on what is running today.** NTT Dagenham counts only its 32 MW operating phase; Pure Brent Cross split into Building 1 (20 MW, operating) and Building 2 (70 MW, under construction); Colt Hayes split into the existing campus (~63 MW, operating) and the consented expansion (97 MW).

@@ -22,7 +22,7 @@
           "id": "3366043",
           "url": "https://www.gov.uk/government/publications/recovered-appeal-land-at-manor-farm-and-land-north-of-wraysbury-reservoir-poyle-road-slough-ref-3366043-10-june-2026"
         },
-        "summary": "Data centre and battery storage on Manor Farm / land north of Wraysbury Reservoir, Poyle Road, on the Slough–Heathrow fringe within Slough's data-centre Availability Zone. Secretary of State allowed the recovered appeal on 10 June 2026. The consented scheme is a data centre with an IT capacity of about 72 MW plus a separate 100 MW battery energy storage system, on an appeal site of about 8.16 hectares (~20.2 acres). Developer/acquisition materials describe a wider ~74-acre Manor Farm holding and up to ~147 MW; those are marketing/holding figures, not the consented data centre.",
+        "summary": "Data centre and battery storage on Manor Farm / land north of Wraysbury Reservoir, Poyle Road, on the Slough–Heathrow fringe within Slough's data-centre Availability Zone. Secretary of State allowed the recovered appeal on 10 June 2026. The consented scheme is a data centre with an IT capacity of about 72 MW plus a separate 100 MW battery energy storage system, on an appeal site of about 8.16 hectares (~20.2 acres). Developer/acquisition materials describe a wider ~74-acre Manor Farm holding and up to ~147 MW; those are marketing/holding figures, not the consented data centre. On 27 July 2026 Tritax Big Box reported that the six-week judicial review period had concluded in its favour and that a pre-let was in solicitors' hands, and it now describes the scheme as a 107 MW data centre. Tritax does not say what the 107 MW measures, so the map keeps the decision documents' figure of about 72 MW IT.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -59,7 +59,16 @@
         },
         "grid_connection": null,
         "cooling": null,
-        "claims_on_record": [],
+        "claims_on_record": [
+          {
+            "claim": "107 MW data centre (Tritax headline figure; it does not say whether this is IT load or total power)",
+            "made_by": "Tritax Big Box REIT",
+            "date": "2026-07-27",
+            "status": "unverified",
+            "source": "https://www.londonstockexchange.com/news-article/BBOX/planning-consent-secured-for-107mw-data-centre/17706085",
+            "archived": null
+          }
+        ],
         "operator_response": null,
         "timeline": [
           {
@@ -71,6 +80,11 @@
             "date": "2026-06-10",
             "event": "Secretary of State allows recovered appeal 3366043 (data centre + BESS)",
             "source": "https://www.gov.uk/government/publications/recovered-appeal-land-at-manor-farm-and-land-north-of-wraysbury-reservoir-poyle-road-slough-ref-3366043-10-june-2026"
+          },
+          {
+            "date": "2026-07-27",
+            "event": "Tritax Big Box RNS: six-week judicial review period concluded successfully; consent described as a 107 MW data centre; pre-let in solicitors' hands",
+            "source": "https://www.londonstockexchange.com/news-article/BBOX/planning-consent-secured-for-107mw-data-centre/17706085"
           }
         ],
         "controversies": [
@@ -100,9 +114,19 @@
             "label": "BBC: Manor Farm go-ahead",
             "url": "https://www.bbc.co.uk/news/articles/ckg0717xr3wo",
             "archived": "https://web.archive.org/web/20260705122742/https://www.bbc.co.uk/news/articles/ckg0717xr3wo"
+          },
+          {
+            "label": "Tritax Big Box RNS 9454N: Planning consent secured for 107MW data centre (27 Jul 2026)",
+            "url": "https://www.londonstockexchange.com/news-article/BBOX/planning-consent-secured-for-107mw-data-centre/17706085",
+            "archived": null
+          },
+          {
+            "label": "Kalkine: text of the Tritax RNS (judicial review, pre-let, power)",
+            "url": "https://kalkinemedia.com/uk/news/announcements/tritax-big-box-reit-obtains-planning-approval-for-107mw-manor-farm-data-centre-in-slough",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -202,10 +226,10 @@
         "local_authority": "Old Oak and Park Royal Development Corporation",
         "corridor": "west",
         "planning_ref": {
-          "id": null,
+          "id": "25/0196/FUMOPDC",
           "url": null
         },
-        "summary": "56 MW AI-ready data centre (LON02) at Premier Park, Park Royal, on a former warehouse site. Operator and press report OPDC planning committee approval in March 2026; about 70 MVA dedicated power via a new substation. Listed as proposed until a lasting OPDC / planning portal case page is linked.",
+        "summary": "56 MW AI-ready data centre (LON02) at Unit F, 6 Premier Park Road, Park Royal NW10 7NZ (in Brent, with OPDC as the planning authority), replacing a vacant warehouse. Full application 25/0196/FUMOPDC for a 25,281 m² (GEA) data centre went to OPDC's Planning Committee on 26 February 2026 with an officer recommendation to approve subject to a s106, and Pure DC announced planning committee approval on 25 March 2026. The committee report records a predicted PUE of 1.15 and, secured by the s106, provision for up to 12 MW of heat export to the OPEN district heat network if it is extended to the site. About 70 MVA of dedicated power via a new substation. SEGRO said on 8 July 2026 that it is in active discussions with two global hyperscalers. Listed as proposed until a lasting OPDC planning register page is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 70,
@@ -255,11 +279,28 @@
           "source": "Pure DC Park Royal site materials"
         },
         "cooling": {
-          "claim": "Closed-loop liquid cooling for high-density / AI workloads; PUE about 1.2 targeted",
-          "basis": "stated",
-          "source": "https://puredc.com/2026/03/25/pure-data-centres-and-segro-joint-venture-receives-planning-committee-approval-for-premier-park-data-centre"
+          "claim": "High-efficiency air-cooled chillers with a predicted PUE of 1.15 (committee report); operator materials also describe closed-loop liquid cooling for high-density workloads",
+          "basis": "planning_doc",
+          "source": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf"
         },
-        "claims_on_record": [],
+        "claims_on_record": [
+          {
+            "claim": "Predicted PUE of 1.15",
+            "made_by": "Applicant (SEGRO and Pure DC), as recorded in the OPDC committee report",
+            "date": "2026-02-26",
+            "status": "unverified",
+            "source": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf",
+            "archived": null
+          },
+          {
+            "claim": "Up to 12 MW of heat export (4 MW per chilled-water system) to the OPEN district heat network if it is extended to the site; the connection provision is secured in the s106",
+            "made_by": "Applicant (SEGRO and Pure DC), as recorded in the OPDC committee report",
+            "date": "2026-02-26",
+            "status": "unverified",
+            "source": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf",
+            "archived": null
+          }
+        ],
         "operator_response": null,
         "timeline": [
           {
@@ -268,9 +309,19 @@
             "source": "https://puredc.com/our-london-park-royal-site"
           },
           {
-            "date": "2026-03",
-            "event": "OPDC planning committee approval reported for 56 MW Premier Park",
+            "date": "2026-02-26",
+            "event": "OPDC Planning Committee considers 25/0196/FUMOPDC; officers recommend approval subject to a s106",
+            "source": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf"
+          },
+          {
+            "date": "2026-03-25",
+            "event": "Pure DC announces planning committee approval for the 56 MW Premier Park data centre",
             "source": "https://puredc.com/2026/03/25/pure-data-centres-and-segro-joint-venture-receives-planning-committee-approval-for-premier-park-data-centre"
+          },
+          {
+            "date": "2026-07-08",
+            "event": "SEGRO: Premier Park planning approval secured ahead of schedule; active discussions with two global hyperscalers",
+            "source": "https://puredc.com/2026/07/08/segro-plc-and-pure-data-centres-group-announce-second-joint-venture-to-develop-48mw-fully-fitted-data-centre-in-paris"
           }
         ],
         "controversies": [],
@@ -284,9 +335,19 @@
             "label": "Pure DC: Park Royal site",
             "url": "https://puredc.com/our-london-park-royal-site",
             "archived": "https://web.archive.org/web/20260723070003/https://puredc.com/our-london-park-royal-site"
+          },
+          {
+            "label": "OPDC Planning Committee report: 25/0196/FUMOPDC (26 Feb 2026)",
+            "url": "https://www.london.gov.uk/moderngovopdc/documents/s63035/05%20Premier%20Park%20-%2025.0196.FUMOPDC%20-%20Committee%20report%20-%20FINAL.pdf",
+            "archived": null
+          },
+          {
+            "label": "Pure DC / SEGRO: second joint venture announcement (8 Jul 2026), with Premier Park update",
+            "url": "https://puredc.com/2026/07/08/segro-plc-and-pure-data-centres-group-announce-second-joint-venture-to-develop-48mw-fully-fitted-data-centre-in-paris",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -310,7 +371,7 @@
           "id": "24/02660/REM",
           "url": null
         },
-        "summary": "210 MW campus (three 70 MW halls plus multi-function building) on the former Allnex paint factory site, West Silvertown / Royal Docks. Newham approval and reserved-matters progress reported 2024–2025; groundbreaking reported February 2026. Listed as proposed until a lasting Newham Public Access case URL (not only a reference number) is linked.",
+        "summary": "210 MW campus (three 70 MW halls plus multi-function building) on the former Allnex paint factory site, West Silvertown / Royal Docks. Newham approval and reserved-matters progress reported 2024–2025; groundbreaking reported February 2026. Listed as proposed until a lasting Newham Public Access case URL (not only a reference number) is linked. McLaren was appointed in February 2026 to build the first building's shell and core and the campus-wide infrastructure; Ada expects the first building to be ready for occupation by the end of 2028.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -365,6 +426,11 @@
             "source": "https://www.royaldocks.london/articles/docklands-data-centre-campus-update"
           },
           {
+            "date": "2026-02-25",
+            "event": "McLaren Construction appointed for the shell and core of the first 70 MW building and campus infrastructure; first building expected ready for occupation by end 2028",
+            "source": "https://datacentrenews.uk/story/mclaren-wins-ada-s-first-70mw-docklands-data-centre"
+          },
+          {
             "date": "2026-02-26",
             "event": "Groundbreaking reported for first 70 MW building",
             "source": "https://adainfrastructure.com/en-US/insights/news/ada-infrastructure-celebrates-groundbreaking-of-its-210-megawatt-docklands-data-center-campus-in-london"
@@ -386,9 +452,14 @@
             "label": "Royal Docks: campus update (cites 24/02660/REM)",
             "url": "https://www.royaldocks.london/articles/docklands-data-centre-campus-update",
             "archived": "https://web.archive.org/web/20260513041416/https://royaldocks.london/articles/docklands-data-centre-campus-update"
+          },
+          {
+            "label": "DataCentreNews UK: McLaren wins Ada's first 70MW Docklands building (25 Feb 2026)",
+            "url": "https://datacentrenews.uk/story/mclaren-wins-ada-s-first-70mw-docklands-data-centre",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "under_construction"
       }
     },
@@ -404,7 +475,7 @@
       "properties": {
         "id": "bidder-street-canning-town",
         "name": "Bidder Street data centre (Canning Town)",
-        "operator": "Undisclosed (application on former EMR site)",
+        "operator": "sineQN, with Legal & General and Goldacre (reported)",
         "status": "in_planning",
         "local_authority": "London Borough of Newham",
         "corridor": "east",
@@ -412,12 +483,19 @@
           "id": "24/00088/FUL",
           "url": "https://pa.newham.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=S7B5SDJYHK500"
         },
-        "summary": "Full application for a data centre (Use Class B8) with plant building and energy centre on the former EMR site, Bidder Street, Canning Town. Accompanied by an Environmental Statement. Megawatt capacity not extracted from documents reviewed so far; pin is approximate pending red-line check.",
+        "summary": "Full application 24/00088/FUL for a hyperscale data centre (Use Class B8), plant building and energy centre on the former EMR scrap-metal site, Bidder Street, Canning Town, with an Environmental Statement. Newham's Strategic Development Committee resolved unanimously to approve it on 15 October 2024. The scheme is reported at about £750m and about 80 MW (lead architect TTSP; DCD reported 77 MW), with the data centre and plant buildings at 72.3 m tall. The developer says the energy centre could become a heat source for thousands of homes. This review could not open the Newham portal to check for a decision notice, so the site stays in_planning against the live application page. Pin is approximate pending a red-line check.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
           "phase_1_mw": null,
-          "max_proposed_mw": null
+          "max_proposed_mw": {
+            "value": 80,
+            "unit": "MW",
+            "basis": "stated",
+            "source": "TTSP (lead architect): £750m, 80MW hyperscale data centre on Bidder Street; DCD reported 77 MW",
+            "page": null,
+            "archived": null
+          }
         },
         "water_litres_pa": null,
         "land": {
@@ -427,20 +505,34 @@
           "alc_grades": null
         },
         "grid_connection": {
-          "summary": "Energy centre included in the application description. Campus megawatt figure not yet recorded here.",
+          "summary": "Energy centre included in the application description. No grid connection figure recorded here.",
           "new_substation": null,
           "overhead_line_upgrades": null,
           "basis": "planning_doc",
           "source": "Newham Public Access 24/00088/FUL description"
         },
         "cooling": null,
-        "claims_on_record": [],
+        "claims_on_record": [
+          {
+            "claim": "The development has the potential to be a heat source for thousands of new and existing homes in Newham",
+            "made_by": "TTSP for sineQN (lead architect announcement)",
+            "date": "2024-10",
+            "status": "unverified",
+            "source": "https://www.ttsp.com/about/news-and-awards/bidder-street-planning-approval/",
+            "archived": null
+          }
+        ],
         "operator_response": null,
         "timeline": [
           {
             "date": "2024-01",
             "event": "Application 24/00088/FUL registered on Newham Public Access (documents dated mid-January 2024)",
             "source": "https://pa.newham.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=S7B5SDJYHK500"
+          },
+          {
+            "date": "2024-10-15",
+            "event": "Newham Strategic Development Committee unanimously resolves to approve 24/00088/FUL",
+            "source": "https://www.newhamcitizen.co.uk/newham-hyperscale-data-centre-approved/"
           }
         ],
         "controversies": [],
@@ -449,10 +541,25 @@
             "label": "Newham Public Access: 24/00088/FUL",
             "url": "https://pa.newham.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=S7B5SDJYHK500",
             "archived": null
+          },
+          {
+            "label": "TTSP: Bidder Street planning approval (80 MW, £750m)",
+            "url": "https://www.ttsp.com/about/news-and-awards/bidder-street-planning-approval/",
+            "archived": null
+          },
+          {
+            "label": "Newham Citizen: hyperscale data centre approved (15 Oct 2024)",
+            "url": "https://www.newhamcitizen.co.uk/newham-hyperscale-data-centre-approved/",
+            "archived": null
+          },
+          {
+            "label": "DCD: 77MW data center proposed in East London",
+            "url": "https://datacenterdynamics.com/en/news/77mw-data-center-proposed-in-east-london-uk",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-20",
-        "operational_reality": "pipeline"
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "consented"
       }
     },
     {
@@ -475,7 +582,7 @@
           "id": "PA/24/01450",
           "url": "https://www.gov.uk/government/publications/recovered-appeal-sites-on-and-around-the-site-of-truman-brewery-tower-hamlets-london-refs-3367041-3367172-3367179-and-3367369-29-july-2026"
         },
-        "summary": "About 5,200 m² Use Class B8 data centre at Grey Eagle Street / Calvin Street within the Truman Brewery complex, Brick Lane. Tower Hamlets refused / would have refused at committee; the appeals were recovered for the Secretary of State, who allowed them on 29 July 2026 (Minister Matthew Pennycook on behalf of the SoS), granting planning permission. Press cites about 4–5.2 MW peak. Local opposition gathered 3,600+ signatures.",
+        "summary": "About 5,200 m² Use Class B8 data centre at Grey Eagle Street / Calvin Street within the Truman Brewery complex, Brick Lane. Tower Hamlets refused / would have refused at committee; the appeals were recovered for the Secretary of State, who allowed them on 29 July 2026 (Minister Matthew Pennycook on behalf of the SoS), granting planning permission. Press cites about 4–5.2 MW peak. Local opposition gathered 3,600+ signatures. No High Court challenge to the July 2026 decision had been reported by 12 November 2026.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -556,7 +663,7 @@
             "archived": null
           }
         ],
-        "last_reviewed": "2026-08-07",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -633,7 +740,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "role": "aggregate",
         "operational_reality": "operating"
       }
@@ -654,7 +761,7 @@
         "status": "operating",
         "local_authority": "Slough Borough Council",
         "corridor": "west",
-        "summary": "VIRTUS Slough campus building LONDON4. Operator spec sheet states 27 MW of IT load and over 10,600 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "VIRTUS Slough campus building LONDON4. The operator's Slough campus page lists 26.6 MW of IT load (its February 2025 spec sheet said 27 MW) and over 10,600 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 40,
@@ -665,19 +772,19 @@
             "archived": null
           },
           "it_load_mw": {
-            "value": 27,
+            "value": 26.6,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS LONDON4 spec sheet: 27 MW of IT load",
+            "source": "VIRTUS Slough campus page (Nov 2026): LONDON4 26.6 MW IT load; the Feb 2025 spec sheet gave 27 MW",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 27,
+            "value": 26.6,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS LONDON4: 27 MW IT load",
+            "source": "VIRTUS Slough campus page (Nov 2026): LONDON4 26.6 MW IT load; the Feb 2025 spec sheet gave 27 MW",
             "page": null,
             "archived": null
           }
@@ -694,6 +801,11 @@
             "label": "VIRTUS LONDON4 spec sheet (PDF)",
             "url": "https://virtusdatacentres.com/images/022025-sepc-specsheets/virtus_spec_sheet_london4.pdf",
             "archived": "https://web.archive.org/web/20250518201202/https://virtusdatacentres.com/images/022025-sepc-specsheets/virtus_spec_sheet_london4.pdf"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -706,7 +818,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -726,7 +838,7 @@
         "status": "operating",
         "local_authority": "Slough Borough Council",
         "corridor": "west",
-        "summary": "Purpose-built colocation at 12 Liverpool Road, Slough. Operator datasheet states 8.72 MW IT capacity across about 4,309 m² technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "Purpose-built colocation at 12 Liverpool Road, Slough. Operator datasheet states 9 MW IT capacity across about 4,309 m² technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 15,
@@ -737,19 +849,19 @@
             "archived": null
           },
           "it_load_mw": {
-            "value": 8.72,
+            "value": 9,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON1 datasheet: 8.72 MW IT capacity",
+            "source": "CyrusOne LON1 page: 9 MW total IT capacity",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 8.72,
+            "value": 9,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON1: 8.72 MW IT",
+            "source": "CyrusOne LON1 page: 9 MW total IT capacity",
             "page": null,
             "archived": null
           }
@@ -778,7 +890,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -889,6 +1001,11 @@
             "label": "Brightlio: Telehouse Docklands among UK largest",
             "url": "https://brightlio.com/data-centres-in-uk/",
             "archived": "https://web.archive.org/web/20260517063840/https://brightlio.com/data-centres-in-uk/"
+          },
+          {
+            "label": "Telehouse: London data centres (five operating buildings)",
+            "url": "https://www.telehouse.net/data-centre-services/uk/london/",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -901,7 +1018,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "role": "aggregate",
         "operational_reality": "operating"
       }
@@ -965,7 +1082,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1023,7 +1140,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1043,7 +1160,7 @@
         "status": "operating",
         "local_authority": "Old Oak and Park Royal Development Corporation",
         "corridor": "west",
-        "summary": "Vantage’s second London campus in Park Royal. Operator states 20 MW of critical IT load across about 194,000 sq ft. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "Vantage’s second London campus in Park Royal. Operator states 20 MW of critical IT load across about 194,000 sq ft. Mapped as operating from operator or third-party records; no council planning-application URL is linked. Opened at the end of September 2025.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -1073,11 +1190,6 @@
         "timeline": [],
         "sources": [
           {
-            "label": "Vantage London II (LHR2)",
-            "url": "https://vantage-dc.com/data-center-locations/emea/london-ii-united-kingdom/",
-            "archived": "https://web.archive.org/web/20260628143935/https://vantage-dc.com/data-center-locations/emea/london-ii-united-kingdom/"
-          },
-          {
             "label": "Vantage: second London campus opening",
             "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
             "archived": "https://web.archive.org/web/20260511182836/https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/"
@@ -1100,7 +1212,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1157,7 +1269,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1209,6 +1321,11 @@
             "label": "Colo-X: Telehouse North Two",
             "url": "https://www.colo-x.com/data-centre/telehouse-north-two/",
             "archived": null
+          },
+          {
+            "label": "Telehouse: London data centres (five operating buildings)",
+            "url": "https://www.telehouse.net/data-centre-services/uk/london/",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1222,7 +1339,7 @@
         "operator_response": null,
         "controversies": [],
         "timeline": [],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "part_of": "telehouse-docklands",
         "operational_reality": "operating"
       }
@@ -1300,7 +1417,7 @@
         "operator_response": null,
         "controversies": [],
         "timeline": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1315,7 +1432,7 @@
       },
       "properties": {
         "id": "vantage-lhr1-powergate",
-        "name": "Vantage London I (LHR1, PowerGate)",
+        "name": "Vantage London I, first building (LHR11, North Acton)",
         "operator": "Vantage Data Centers",
         "status": "operating",
         "local_authority": "London Borough of Ealing",
@@ -1324,7 +1441,7 @@
           "id": null,
           "url": null
         },
-        "summary": "Vantage flagship London campus in the PowerGate / North Acton area. Operator states 55 MW of critical IT load once fully built across two multi-storey facilities on about five acres. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "First of two buildings on Vantage's London I campus (PowerGate / North Acton, about five acres), completed by 2025 (Baxtel). Vantage states 55 MW of IT capacity for the two-building campus once development completes (September 2025) and does not publish a per-building figure, so this record carries half (27.5 MW) as an estimate; the second building is mapped separately as under construction. The 80 MVA substation figure is for the campus. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 80,
@@ -1335,19 +1452,19 @@
             "archived": null
           },
           "it_load_mw": {
-            "value": 55,
+            "value": 27.5,
             "unit": "MW",
-            "basis": "stated",
-            "source": "Vantage London I (LHR1): 55 MW critical IT load at full campus",
+            "basis": "estimated",
+            "source": "Half of Vantage's stated 55 MW for the two-building London I campus (no per-building figure published)",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 55,
+            "value": 27.5,
             "unit": "MW",
-            "basis": "stated",
-            "source": "Vantage LHR1 operator: 55 MW IT capacity once fully built",
+            "basis": "estimated",
+            "source": "Half of Vantage's stated 55 MW for the two-building London I campus (no per-building figure published)",
             "page": null,
             "archived": null
           }
@@ -1381,12 +1498,17 @@
         "controversies": [],
         "sources": [
           {
-            "label": "Vantage London I (LHR1)",
-            "url": "https://vantage-dc.com/data-center-locations/emea/london-i-united-kingdom/",
-            "archived": "https://web.archive.org/web/20260712082543/https://vantage-dc.com/data-center-locations/emea/london-i-united-kingdom/"
+            "label": "Vantage: LHR2 opening release (Sep 2025), with London I at 55 MW once complete",
+            "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+            "archived": null
+          },
+          {
+            "label": "Baxtel: Vantage LHR11 (first London I building, completed 2025)",
+            "url": "https://baxtel.com/data-center/vantage-london-i-campus",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1451,7 +1573,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1516,7 +1638,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1587,7 +1709,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "under_construction"
       }
     },
@@ -1645,6 +1767,11 @@
             "label": "VIRTUS: LONDON9 page (campus MW list)",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1657,7 +1784,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1710,6 +1837,11 @@
             "label": "VIRTUS: LONDON9 Slough",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1722,7 +1854,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1775,6 +1907,11 @@
             "label": "VIRTUS: LONDON9 page (campus MW list)",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1787,7 +1924,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1807,23 +1944,23 @@
         "status": "operating",
         "local_authority": "Slough Borough Council",
         "corridor": "west",
-        "summary": "VIRTUS Slough campus building LONDON11. Operator campus listing states 13 MW IT load and 5,500 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "VIRTUS Slough campus building LONDON11. Operator campus listing states 13.3 MW IT load and 5,500 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
-            "value": 13,
+            "value": 13.3,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS Slough campus listing: LONDON11 13 MW",
+            "source": "VIRTUS Slough campus page: LONDON11 13.3 MW IT load",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 13,
+            "value": 13.3,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS LONDON11: 13 MW IT load",
+            "source": "VIRTUS Slough campus page: LONDON11 13.3 MW IT load",
             "page": null,
             "archived": null
           }
@@ -1840,6 +1977,11 @@
             "label": "VIRTUS: LONDON9 page (campus MW list)",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1852,7 +1994,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1905,6 +2047,11 @@
             "label": "VIRTUS: LONDON9 page (campus MW list)",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: Slough campus page (building MW list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/slough-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1917,7 +2064,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -1934,17 +2081,17 @@
         "id": "virtus-london19-slough",
         "name": "VIRTUS LONDON19 (Slough)",
         "operator": "VIRTUS Data Centres (STT GDC)",
-        "status": "operating",
+        "status": "proposed",
         "local_authority": "Slough Borough Council",
         "corridor": "west",
-        "summary": "VIRTUS Slough campus building LONDON19. Operator campus listing states 32.5 MW. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "New VIRTUS building on the Slough Trading Estate, announced 30 June 2026: it will deliver 32.5 MW of IT load, with planning permission granted under the Slough Trading Estate Simplified Planning Zone and SEGRO developing the powered shell; construction is expected to start shortly after design approval. Earlier versions of this map listed it as operating because the VIRTUS campus page lists its megawatts without a status; that was wrong. Held at proposed because a Simplified Planning Zone consent has no application page to link. The campus page lists 33.5 MW; the press-release figure is used. Pin is campus-approximate.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
             "value": 32.5,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS Slough campus listing: LONDON19 32.5 MW",
+            "source": "VIRTUS press release, 30 June 2026: LONDON19 will deliver 32.5 MW of IT load",
             "page": null,
             "archived": null
           },
@@ -1953,7 +2100,7 @@
             "value": 32.5,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS LONDON19: 32.5 MW",
+            "source": "VIRTUS press release, 30 June 2026: 32.5 MW of IT load",
             "page": null,
             "archived": null
           }
@@ -1964,12 +2111,23 @@
           "land_type": "industrial_active",
           "alc_grades": null
         },
-        "timeline": [],
+        "timeline": [
+          {
+            "date": "2026-06-30",
+            "event": "VIRTUS announces LONDON19 (32.5 MW IT), consented under the Slough Trading Estate SPZ; SEGRO to build the powered shell",
+            "source": "https://virtusdatacentres.com/press-releases/virtus-announces-expansion-with-the-addition-of-london19"
+          }
+        ],
         "sources": [
           {
             "label": "VIRTUS: LONDON9 page (campus MW list)",
             "url": "https://virtusdatacentres.com/locations/uk/london/slough-london9",
             "archived": "https://web.archive.org/web/20260215011525/https://virtusdatacentres.com/locations/uk/london/slough-london9"
+          },
+          {
+            "label": "VIRTUS: expansion with the addition of LONDON19 (30 Jun 2026)",
+            "url": "https://virtusdatacentres.com/press-releases/virtus-announces-expansion-with-the-addition-of-london19",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -1978,12 +2136,16 @@
         },
         "water_litres_pa": null,
         "grid_connection": null,
-        "cooling": null,
+        "cooling": {
+          "claim": "Advanced cooling systems and provision for the future export of waste heat to the local community; BREEAM Excellent targeted",
+          "basis": "stated",
+          "source": "https://virtusdatacentres.com/press-releases/virtus-announces-expansion-with-the-addition-of-london19"
+        },
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
-        "operational_reality": "operating"
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "consented"
       }
     },
     {
@@ -2054,7 +2216,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2119,7 +2281,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2169,9 +2331,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "VIRTUS: Enfield campus (Stockley MW list)",
-            "url": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
-            "archived": "https://web.archive.org/web/20260506103423/https://virtusdatacentres.com/locations/uk/london/enfield-campus"
+            "label": "VIRTUS: Stockley Park campus page (building list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -2184,7 +2346,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2204,23 +2366,23 @@
         "status": "operating",
         "local_authority": "London Borough of Hillingdon",
         "corridor": "west",
-        "summary": "VIRTUS Stockley Park campus building LONDON7. Operator lists 28 MW IT load and 13,000 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "VIRTUS Stockley Park campus building LONDON7. The operator's Stockley Park page lists 32.5 MW of IT load and 13,000 m² net technical space (an older operator list gave 28 MW). Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
-            "value": 28,
+            "value": 32.5,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS Stockley / Enfield campus listing: LONDON7 28 MW",
+            "source": "VIRTUS Stockley Park campus page (Nov 2026): LONDON7 32.5 MW IT load (an older operator list gave 28 MW)",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 28,
+            "value": 32.5,
             "unit": "MW",
             "basis": "stated",
-            "source": "VIRTUS LONDON7: 28 MW IT load",
+            "source": "VIRTUS Stockley Park campus page (Nov 2026): LONDON7 32.5 MW IT load (an older operator list gave 28 MW)",
             "page": null,
             "archived": null
           }
@@ -2234,9 +2396,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "VIRTUS: Enfield campus (Stockley MW list)",
-            "url": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
-            "archived": "https://web.archive.org/web/20260506103423/https://virtusdatacentres.com/locations/uk/london/enfield-campus"
+            "label": "VIRTUS: Stockley Park campus page (building list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -2249,7 +2411,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2269,7 +2431,7 @@
         "status": "operating",
         "local_authority": "London Borough of Hillingdon",
         "corridor": "west",
-        "summary": "VIRTUS Stockley Park campus building LONDON8. Operator lists 18 MW IT load and 7,000 m² net technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "VIRTUS Stockley Park campus building LONDON8. The current Stockley Park page lists it as a bespoke design with 7,000 m² net technical space and no MW; an earlier operator list gave 18 MW, which fits the 112.5 MW campus total together with LONDON14. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -2299,9 +2461,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "VIRTUS: Enfield campus (Stockley MW list)",
-            "url": "https://virtusdatacentres.com/locations/uk/london/enfield-campus",
-            "archived": "https://web.archive.org/web/20260506103423/https://virtusdatacentres.com/locations/uk/london/enfield-campus"
+            "label": "VIRTUS: Stockley Park campus page (building list, Nov 2026)",
+            "url": "https://virtusdatacentres.com/locations/uk/london/stockley-park-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -2314,7 +2476,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2364,9 +2526,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "NTT: Slough 2 Data Center",
-            "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/slough-2-data-center",
-            "archived": "https://web.archive.org/web/20260312112839/https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/slough-2-data-center"
+            "label": "NTT DATA: Slough 2 (1.8 MW)",
+            "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-2-data-center",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -2379,7 +2541,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2430,7 +2592,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2481,7 +2643,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2604,7 +2766,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "telehouse-docklands",
         "operational_reality": "under_construction"
       }
@@ -2709,7 +2871,14 @@
         "corridor": "west",
         "summary": "Serverfarm LON1 in Feltham on the west London / Heathrow fringe. Trade and directory sources commonly cite about 11.4 MW of IT capacity for the hall. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
-          "grid_connection_mw": null,
+          "grid_connection_mw": {
+            "value": 18,
+            "unit": "MVA",
+            "basis": "stated",
+            "source": "Serverfarm London page: 18 MVA utility power",
+            "page": null,
+            "archived": null
+          },
           "it_load_mw": {
             "value": 11.4,
             "unit": "MW",
@@ -2752,7 +2921,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2772,7 +2941,7 @@
         "status": "operating",
         "local_authority": "London Borough of Tower Hamlets",
         "corridor": "east",
-        "summary": "Digital Realty (former Interxion) presence in the Harbour Exchange / Docklands interconnection cluster. Operator London metro footprint spans multiple facilities; this pin is a Docklands location seed until hall-specific megawatts and a lasting planning URL are linked. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "Digital Realty (former Interxion) presence in the Docklands interconnection cluster: the operator lists LHR19 (Cloud House, E14 9SZ) and LHR20 (227 Marsh Wall, E14 9SD). This pin stands for both until hall-specific megawatts are published. Mapped as operating from operator records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -2788,8 +2957,8 @@
         "timeline": [],
         "sources": [
           {
-            "label": "Digital Realty: London",
-            "url": "https://www.digitalrealty.com/data-centers/emea/united-kingdom/london",
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
             "archived": null
           }
         ],
@@ -2803,7 +2972,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2912,7 +3081,7 @@
         "status": "operating",
         "local_authority": "Dacorum Borough Council",
         "corridor": "north",
-        "summary": "NTT Hemel Hempstead 1 at Boundary Way / Centro. About 2 MW of IT load. North M25 cluster marketed into the London metro. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "NTT Hemel Hempstead 1 at Boundary Way / Centro. About 2 MW of IT load. North M25 cluster marketed into the London metro. Mapped as operating from operator or third-party records; no council planning-application URL is linked. NTT's current London page names six of its seven London-area sites and does not list HH1; its PeeringDB entry was still current in September 2025.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -2957,7 +3126,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -2977,23 +3146,23 @@
         "status": "operating",
         "local_authority": "Dacorum Borough Council",
         "corridor": "north",
-        "summary": "NTT Hemel Hempstead 2 on Maylands Avenue. Secondary sources put maximum client IT load around 6.2 MW. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "NTT Hemel Hempstead 2 at 150 Maylands Avenue. Operator states 5.8 MW of critical IT load and over 2,200 m² of server space (replacing an earlier secondary figure of about 6.2 MW). Mapped as operating from operator records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
-            "value": 6.2,
+            "value": 5.8,
             "unit": "MW",
             "basis": "stated",
-            "source": "Secondary reporting of NTT Hemel HH2 maximum client IT load (about 6.2 MW)",
+            "source": "NTT DATA Hemel Hempstead 2 page: 5.8 MW of critical IT load",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 6.2,
+            "value": 5.8,
             "unit": "MW",
             "basis": "stated",
-            "source": "NTT HH2: about 6.2 MW IT (secondary)",
+            "source": "NTT DATA Hemel Hempstead 2 page: 5.8 MW of critical IT load",
             "page": null,
             "archived": null
           }
@@ -3010,6 +3179,11 @@
             "label": "PeeringDB: NTT Hemel HH2",
             "url": "https://www.peeringdb.com/fac/9032",
             "archived": "https://web.archive.org/web/20260309084301/https://www.peeringdb.com/fac/9032"
+          },
+          {
+            "label": "NTT DATA: Hemel Hempstead 2 (5.8 MW)",
+            "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-2-data-center",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3022,7 +3196,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -3072,9 +3246,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "NTT: Hemel Hempstead 3",
-            "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/hemel-hempstead-3-data-center",
-            "archived": "https://web.archive.org/web/20260313142737/https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/hemel-hempstead-3-data-center"
+            "label": "NTT DATA: Hemel Hempstead 3 (20 MW)",
+            "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-3-data-center",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3087,7 +3261,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -3107,7 +3281,7 @@
         "status": "operating",
         "local_authority": "Dacorum Borough Council",
         "corridor": "north",
-        "summary": "NTT Hemel Hempstead 4 at Blossom Way. Operator states a maximum of 12 MW IT load; on-site substation 60 MVA. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "NTT Hemel Hempstead 4 at Blossom Way. Operator states a maximum of 12 MW IT load; on-site substation 60 MVA. Mapped as operating from operator or third-party records; no council planning-application URL is linked. The operator page still uses the future tense, and an older NTT brochure and PeeringDB cite up to 24 MW; the current page figure is used.",
         "power": {
           "grid_connection_mw": {
             "value": 60,
@@ -3144,9 +3318,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "NTT: Hemel Hempstead 4",
-            "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/hemel-hempstead-4-data-center",
-            "archived": "https://web.archive.org/web/20260515225102/https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/hemel-hempstead-4-data-center"
+            "label": "NTT DATA: Hemel Hempstead 4 (12 MW, 60 MVA)",
+            "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/hemel-hempstead-4-data-center",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3159,7 +3333,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -3231,7 +3405,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "role": "aggregate",
         "operational_reality": "operating"
       }
@@ -3252,7 +3426,7 @@
         "status": "proposed",
         "local_authority": "Hertsmere Borough Council",
         "corridor": "north",
-        "summary": "Proposed redevelopment of the former Mercure Hotel / Hilfield Park site near Watford–Elstree. Operator cites 250 MVA from 2028; trade reporting about 200 MW campus. Held at proposed until a lasting Hertsmere Public Access URL is linked.",
+        "summary": "Proposed redevelopment of the former Mercure Hotel / Hilfield Park site near Watford and Elstree (about 7.3 ha). Ark applied for planning permission (reported January 2026). The operator's page cites 250 MVA delivered from 2028 across 6+ data centres, about 200 MW of compute, and ready for service in 2029. Held at proposed until a lasting Hertsmere Public Access URL is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 250,
@@ -3286,7 +3460,13 @@
           "land_type": "brownfield",
           "alc_grades": null
         },
-        "timeline": [],
+        "timeline": [
+          {
+            "date": "2026-01",
+            "event": "Ark reported to have applied for planning permission for the 7.3 ha former hotel site",
+            "source": "https://www.structureresearch.net/2026/01/14/ark-data-centres-details-plans-for-latest-london-campus"
+          }
+        ],
         "sources": [
           {
             "label": "Ark: Elstree",
@@ -3297,6 +3477,11 @@
             "label": "DCD: 200 MW Watford campus",
             "url": "https://www.datacenterdynamics.com/en/news/ark-plans-200mw-data-center-campus-in-watford-uk/",
             "archived": "https://web.archive.org/web/20260208103313/https://www.datacenterdynamics.com/en/news/ark-plans-200mw-data-center-campus-in-watford-uk/"
+          },
+          {
+            "label": "Structure Research: Ark details plans for latest London campus (14 Jan 2026)",
+            "url": "https://www.structureresearch.net/2026/01/14/ark-data-centres-details-plans-for-latest-london-campus",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3309,7 +3494,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "pipeline"
       }
     },
@@ -3381,7 +3566,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -3401,7 +3586,7 @@
         "status": "in_planning",
         "local_authority": "Thurrock Council",
         "corridor": "east",
-        "summary": "Hybrid application for a hyperscale campus on the former Arena Essex raceway site, Purfleet / West Thurrock (about 52 ha). Up to four data centre buildings (up to 130,500 m² GEA). Press identifies Google as intended operator. Hall megawatts not yet itemised from a single clear MW line. Live Thurrock portal.",
+        "summary": "Hybrid application for a hyperscale campus on the former Arena Essex raceway site, Purfleet / West Thurrock (about 52 ha). Up to four data centre buildings (up to 130,500 m² GEA). Press identifies Google as intended operator. Hall megawatts not yet itemised from a single clear MW line. Live Thurrock portal. Still awaiting a decision on the Thurrock portal on 12 November 2026 (received 12 May 2025, validated 4 June 2025).",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -3421,7 +3606,13 @@
           "land_type": "brownfield",
           "alc_grades": null
         },
-        "timeline": [],
+        "timeline": [
+          {
+            "date": "2025-06-04",
+            "event": "Application 25/00573/OUT validated (received 12 May 2025)",
+            "source": "https://regs.thurrock.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=SW5PMMQGMBJ00"
+          }
+        ],
         "sources": [
           {
             "label": "Thurrock Public Access: 25/00573/OUT",
@@ -3431,6 +3622,11 @@
           {
             "label": "Guardian: Thurrock hyperscale",
             "url": "https://www.theguardian.com/technology/2025/sep/15/google-datacentre-kent-co2-thurrock-uk-ai",
+            "archived": null
+          },
+          {
+            "label": "Big Issue: bugs and bikers against Google's Thurrock data centre (4 Aug 2026)",
+            "url": "https://www.bigissue.com/news/environment/bugs-and-bikers-google-data-centre/",
             "archived": null
           }
         ],
@@ -3442,15 +3638,24 @@
         "grid_connection": null,
         "cooling": null,
         "claims_on_record": [],
-        "operator_response": null,
+        "operator_response": {
+          "date": "2026-08-04",
+          "text": "Google told Big Issue that the figures cited do not take into account its carbon-free commitments and likely mitigations, and that it aims to run all its data centres, including new facilities, on 24/7 carbon-free energy by 2030.",
+          "source": "https://www.bigissue.com/news/environment/bugs-and-bikers-google-data-centre/"
+        },
         "controversies": [
           {
             "summary": "Large local interest; carbon / AI footprint coverage of the hyperscale proposal",
             "source": "https://www.theguardian.com/technology/2025/sep/15/google-datacentre-kent-co2-thurrock-uk-ai",
             "label": "campaign"
+          },
+          {
+            "summary": "Buglife's petition against the scheme passed 30,000 signatures, and Foxglove estimates the campus would emit about half a million tonnes of CO2 a year. Google's application describes the carbon impact as minor adverse and not significant against UK carbon budgets.",
+            "source": "https://www.bigissue.com/news/environment/bugs-and-bikers-google-data-centre/",
+            "label": "campaign"
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "pipeline"
       }
     },
@@ -3503,6 +3708,11 @@
             "label": "Colo-X: Digital Realty Oliver's Yard",
             "url": "https://www.colo-x.com/data-centre/digital-realty-trust-olivers-yard/",
             "archived": "https://web.archive.org/web/20190720161833/https://www.colo-x.com:80/data-centre/digital-realty-trust-olivers-yard/"
+          },
+          {
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3515,7 +3725,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -3636,7 +3846,7 @@
         "status": "proposed",
         "local_authority": "Buckinghamshire Council",
         "corridor": "west",
-        "summary": "CyrusOne LON6 at Seven Hills Road, Iver Heath. Operator states 90 MW of IT capacity across ten 9 MW data halls (30,000 m²) and 160 MVA power capacity via 132 kV feeds. Held at proposed until a lasting Buckinghamshire Public Access URL for the live consent is linked.",
+        "summary": "CyrusOne LON6 at Seven Hills Road, Iver Heath, near the Iver Grid Supply Point. The operator page (November 2026) lists it as in development with 108 MW of total IT capacity across about 30,000 m² and 160 MVA of power via 132 kV feeds; earlier materials gave 90 MW across ten 9 MW halls. Held at proposed until a lasting Buckinghamshire Public Access URL for the live consent is linked.",
         "power": {
           "grid_connection_mw": {
             "value": 160,
@@ -3647,19 +3857,19 @@
             "archived": null
           },
           "it_load_mw": {
-            "value": 90,
+            "value": 108,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON6 page: 90 MW Total Megawatts IT Capacity",
+            "source": "CyrusOne LON6 page (Nov 2026): 108 MW total IT capacity, in development",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 90,
+            "value": 108,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON6: 90 MW IT capacity",
+            "source": "CyrusOne LON6 page (Nov 2026): 108 MW total IT capacity, in development",
             "page": null,
             "archived": null
           }
@@ -3688,7 +3898,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -3708,7 +3918,7 @@
         "status": "proposed",
         "local_authority": "Buckinghamshire Council",
         "corridor": "west",
-        "summary": "SEGRO data centre campus at Thorney Business Park / Thorney Lane, Iver (M25 fringe between Slough and Hayes). Planning materials describe a hybrid multi-building campus (DC1 in detail plus further outline floorspace). Committee / press report planning permission for a three-building campus. Campus megawatts not yet pinned to a single operator MW line here. Held at proposed until lasting portal URL and stated MW are linked.",
+        "summary": "SEGRO data centre campus at Thorney Business Park / Thorney Lane, Iver (M25 fringe between Slough and Hayes). Planning materials describe a hybrid multi-building campus (DC1 in detail plus further outline floorspace). Committee / press report planning permission for a three-building campus. Campus megawatts not yet pinned to a single operator MW line here. Held at proposed until lasting portal URL and stated MW are linked. No construction start had been reported by November 2026.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -3746,7 +3956,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -3804,6 +4014,11 @@
             "label": "Digital Realty: LGW16 campus context (72 MVA)",
             "url": "https://www.digitalrealty.co.uk/data-centers/emea/london/lgw16",
             "archived": "https://web.archive.org/web/20250909040950/https://www.digitalrealty.co.uk/data-centers/emea/london/lgw16"
+          },
+          {
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3816,7 +4031,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "beyond_m25": true,
         "operational_reality": "operating"
       }
@@ -3875,6 +4090,11 @@
             "label": "Digital Realty: LGW16",
             "url": "https://www.digitalrealty.co.uk/data-centers/emea/london/lgw16",
             "archived": "https://web.archive.org/web/20250909040950/https://www.digitalrealty.co.uk/data-centers/emea/london/lgw16"
+          },
+          {
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -3887,7 +4107,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "beyond_m25": true,
         "operational_reality": "operating"
       }
@@ -3953,7 +4173,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4019,7 +4239,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4085,7 +4305,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4151,7 +4371,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4204,6 +4424,11 @@
             "label": "Digital Realty: LON1 Hanbury Street",
             "url": "https://www.digitalrealty.co.uk/data-centers/emea/london/lon1",
             "archived": "https://web.archive.org/web/20250909033729/https://www.digitalrealty.co.uk/data-centers/emea/london/lon1"
+          },
+          {
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -4216,7 +4441,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4236,23 +4461,23 @@
         "status": "operating",
         "local_authority": "London Borough of Hillingdon",
         "corridor": "west",
-        "summary": "CyrusOne LON2 at Prologis Park Heathrow, Stockley Road, West Drayton. Operator states 13.92 MW of IT load and 7,484 m² of technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "CyrusOne LON2 at Prologis Park Heathrow, Stockley Road, West Drayton. Operator states 14 MW of IT load and 7,484 m² of technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
-            "value": 13.92,
+            "value": 14,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON2 page / datasheet: 13.92 MW of IT load",
+            "source": "CyrusOne LON2 page: 14 MW total IT capacity",
             "page": null,
             "archived": null
           },
           "phase_1_mw": null,
           "max_proposed_mw": {
-            "value": 13.92,
+            "value": 14,
             "unit": "MW",
             "basis": "stated",
-            "source": "CyrusOne LON2: 13.92 MW IT capacity",
+            "source": "CyrusOne LON2 page: 14 MW total IT capacity",
             "page": null,
             "archived": null
           }
@@ -4281,7 +4506,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4303,7 +4528,14 @@
         "corridor": "west",
         "summary": "CyrusOne LON3 at Stirling Road, Slough. Operator states 9 MW of IT capacity and 3,600 m² of technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
-          "grid_connection_mw": null,
+          "grid_connection_mw": {
+            "value": 15,
+            "unit": "MVA",
+            "basis": "stated",
+            "source": "CyrusOne LON3 page: active/active dual redundant power supplies of 15 MVA",
+            "page": null,
+            "archived": null
+          },
           "it_load_mw": {
             "value": 9,
             "unit": "MW",
@@ -4346,7 +4578,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4368,7 +4600,14 @@
         "corridor": "west",
         "summary": "CyrusOne LON4 at 225B Bath Road, Slough. Operator states 18 MW IT capacity and 9,526 m² of technical space. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
-          "grid_connection_mw": null,
+          "grid_connection_mw": {
+            "value": 27,
+            "unit": "MVA",
+            "basis": "stated",
+            "source": "CyrusOne LON4 page: active/active dual redundant power supplies of 27 MVA",
+            "page": null,
+            "archived": null
+          },
           "it_load_mw": {
             "value": 18,
             "unit": "MW",
@@ -4411,7 +4650,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4483,7 +4722,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4503,7 +4742,7 @@
         "status": "operating",
         "local_authority": "London Borough of Hillingdon",
         "corridor": "west",
-        "summary": "VIRTUS Stockley Park campus building LONDON14 (bespoke design on the operator campus page; about 8,400 m² NTM). Directory listings commonly cite about 22 MW for LONDON14 at Horton Road / West Drayton. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "VIRTUS Stockley Park campus building LONDON14 (bespoke design on the operator campus page; about 8,400 m² NTM; built 2025 per Baxtel). Directory listings cite about 22 MW. The operator's 112.5 MW campus total, less the stated LONDON5, 6 and 7 figures, leaves 40 MW for LONDON8 and LONDON14, which matches 18 + 22. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -4548,7 +4787,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4599,7 +4838,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4665,7 +4904,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4686,7 +4925,7 @@
         "status": "operating",
         "local_authority": "Slough Borough Council",
         "corridor": "west",
-        "summary": "Equinix LD13x hyperscale portion of the Liverpool Road campus (xScale joint venture with GIC), carved from unused LD10 capacity. Directory listings cite about 9 MW. Mapped as operating from operator or third-party records; no council planning-application URL is linked.",
+        "summary": "Equinix LD13x hyperscale portion of the Liverpool Road campus (xScale joint venture with GIC), carved from unused LD10 capacity. Directory listings cite about 9 MW. Mapped as operating from operator or third-party records; no council planning-application URL is linked. Aggregators disagree on its size: Cloudscene lists 17 MW gross colocation, against the 9 MW used here.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -4731,7 +4970,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -4783,7 +5022,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "telehouse-docklands",
         "operational_reality": "operating"
       }
@@ -4834,9 +5073,9 @@
         "timeline": [],
         "sources": [
           {
-            "label": "NTT: Slough 3 Data Center",
-            "url": "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/slough-3-data-center",
-            "archived": "https://web.archive.org/web/20260420153252/https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/emea/slough-3-data-center"
+            "label": "NTT DATA: Slough 3 (2.7 MW)",
+            "url": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/emea/london-data-centers/slough-3-data-center",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -4849,7 +5088,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -4914,7 +5153,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "kao-harlow-campus",
         "operational_reality": "operating"
       }
@@ -4980,7 +5219,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "kao-harlow-campus",
         "operational_reality": "operating"
       }
@@ -5001,7 +5240,7 @@
         "status": "proposed",
         "local_authority": "Harlow District Council",
         "corridor": "north",
-        "summary": "Kao Data KLON-03 at Harlow — operator lists 17.6 MW under development (liquid-cooled AI hall in operator news). Held at proposed until a lasting portal URL is linked (not upgraded to under construction without that URL).",
+        "summary": "Kao Data KLON-03 at Harlow: operator lists 17.6 MW under development (liquid-cooled AI hall in operator news). Held at proposed until a lasting portal URL is linked (not upgraded to under construction without that URL). On 8 June 2026 Kao announced a 22 MW, ten-year Nebius AI deployment at KLON-03; that is more than the 17.6 MW Kao lists for the building, and the release does not explain the difference.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -5028,12 +5267,23 @@
           "land_type": "industrial_active",
           "alc_grades": null
         },
-        "timeline": [],
+        "timeline": [
+          {
+            "date": "2026-06-08",
+            "event": "Kao Data announces a 22 MW, 10-year Nebius AI infrastructure agreement at KLON-03",
+            "source": "https://kaodata.com/discover/news/nebius-chooses-kao-datas-harlow-campus-for-major-ai-infrastructure-deployment/"
+          }
+        ],
         "sources": [
           {
             "label": "Kao Data: Harlow",
             "url": "https://kaodata.com/locations/harlow/",
             "archived": "https://web.archive.org/web/20260608145512/https://kaodata.com/locations/harlow/"
+          },
+          {
+            "label": "Kao Data: Nebius chooses Harlow campus (8 Jun 2026)",
+            "url": "https://kaodata.com/discover/news/nebius-chooses-kao-datas-harlow-campus-for-major-ai-infrastructure-deployment/",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -5042,11 +5292,15 @@
         },
         "water_litres_pa": null,
         "grid_connection": null,
-        "cooling": null,
+        "cooling": {
+          "claim": "Direct-to-chip liquid cooling to minimise water use; campus on 100% renewable electricity with HVO-fuelled backup generators",
+          "basis": "stated",
+          "source": "https://kaodata.com/discover/news/nebius-chooses-kao-datas-harlow-campus-for-major-ai-infrastructure-deployment/"
+        },
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "kao-harlow-campus",
         "operational_reality": "under_construction"
       }
@@ -5112,7 +5366,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "part_of": "kao-harlow-campus",
         "operational_reality": "pipeline"
       }
@@ -5152,6 +5406,11 @@
             "label": "Digital Realty: London metro data centres (LGW14 Woking in the LGW/Gatwick set)",
             "url": "https://www.digitalrealty.co.uk/data-centers/emea/london",
             "archived": "https://web.archive.org/web/20250909040950/https://www.digitalrealty.co.uk/data-centers/emea/london/lgw16"
+          },
+          {
+            "label": "Digital Realty: London data centres (building list)",
+            "url": "https://www.digitalrealty.com/data-centers/emea/london",
+            "archived": null
           }
         ],
         "planning_ref": {
@@ -5164,7 +5423,7 @@
         "claims_on_record": [],
         "operator_response": null,
         "controversies": [],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "beyond_m25": true,
         "operational_reality": "operating"
       }
@@ -5248,7 +5507,7 @@
             "archived": "https://web.archive.org/web/20250917155616/https://www.newcivilengineer.com/latest/google-opens-waltham-cross-data-centre-as-part-of-5bn-uk-investment-17-09-2025/"
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -5321,6 +5580,11 @@
             "date": "2025-10",
             "event": "Site sold to Equinix (£3.9bn); rebranded the Hertfordshire Campus",
             "source": "https://www.pbctoday.co.uk/news/projects/south-mimms-data-centre-site-sold-for-3-9bn/156575/"
+          },
+          {
+            "date": "2026-11",
+            "event": "Equinix reported in detailed discussions with Hertsmere about the infrastructure the campus needs",
+            "source": "https://www.barnetsociety.org.uk/fields-next-to-junction-24-as-well-as-junction-23-alongside-m25-motorway-are-being-proposed-as-sites-for-new-data-centres/"
           }
         ],
         "controversies": [],
@@ -5339,9 +5603,14 @@
             "label": "DC01UK proposals",
             "url": "https://dc01uk.com/proposals/",
             "archived": null
+          },
+          {
+            "label": "Barnet Society: M25 junction 23 and 24 data centre sites (9 Nov 2026)",
+            "url": "https://www.barnetsociety.org.uk/fields-next-to-junction-24-as-well-as-junction-23-alongside-m25-motorway-are-being-proposed-as-sites-for-new-data-centres/",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-25",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -5365,7 +5634,7 @@
           "id": null,
           "url": null
         },
-        "summary": "Proposed 175-hectare, about 600 MW campus of up to twelve buildings (up to about 400,000 m²) on agricultural land at Fen Lane / Dunnings Lane, North Ockendon / Upminster; marketed as the 'London Data Freeport' with reported £5.3bn cost and a £116m upgrade to Warley substation for about 445 MW of renewable capacity. Havering approved a draft Local Development Order for consultation (ran March–April 2026). Held at proposed until a lasting Havering Public Access / LDO URL is linked. Location pin is approximate.",
+        "summary": "Proposed 175-hectare, about 600 MW campus of up to twelve buildings (up to about 400,000 m²) on agricultural land at Fen Lane / Dunnings Lane, North Ockendon / Upminster; marketed as the 'London Data Freeport' with reported £5.3bn cost and a £116m upgrade to Warley substation for about 445 MW of renewable capacity. Havering approved a draft Local Development Order for consultation (ran March–April 2026). Held at proposed until a lasting Havering Public Access / LDO URL is linked. Location pin is approximate. No adoption decision had been published by 12 November 2026; Havering's project page was last updated in March 2026.",
         "power": {
           "grid_connection_mw": {
             "value": 445,
@@ -5428,9 +5697,14 @@
             "label": "East London Times: East Havering data centre plans",
             "url": "https://eastlondontimes.co.uk/help-resources/east-havering-data-centre-plans-what-it-means-for-the-borough/",
             "archived": null
+          },
+          {
+            "label": "Havering Council: East Havering Datacentre and Ecology Park",
+            "url": "https://www.havering.gov.uk/regeneration-3/east-havering-datacentre-ecology-park",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-20",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "pipeline"
       }
     },
@@ -5439,8 +5713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4216,
-          51.5084
+          -0.3938,
+          51.5102
         ]
       },
       "properties": {
@@ -5454,7 +5728,7 @@
           "id": null,
           "url": null
         },
-        "summary": "Colt DCS's existing Hayes Digital Park data centres. Colt says its approved expansion adds 97 MW and takes the campus to about 160 MW, which puts today's IT power at about 63 MW; that figure is derived from the two operator numbers, not published on its own. Mapped as operating from operator records; pin nudged from the expansion.",
+        "summary": "Colt DCS's existing Hayes Digital Park data centres. Colt says its approved expansion adds 97 MW and takes the campus to about 160 MW, which puts today's IT power at about 63 MW; that figure is derived from the two operator numbers, not published on its own. Mapped as operating from operator records. Pin at the campus postcode (UB4 0JZ), approximate.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -5488,7 +5762,7 @@
             "archived": "https://web.archive.org/web/20260309021908/https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2025/11/colt-dcs-london-hayes-expansion"
           }
         ],
-        "last_reviewed": "2026-10-05",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "operating"
       }
     },
@@ -5497,22 +5771,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.421,
-          51.508
+          -0.3949,
+          51.5124
         ]
       },
       "properties": {
         "id": "colt-dcs-hayes",
         "name": "Colt DCS Hayes Digital Park (expansion)",
         "operator": "Colt Data Centre Services",
-        "status": "proposed",
+        "status": "approved",
         "local_authority": "London Borough of Hillingdon",
         "corridor": "west",
         "planning_ref": {
-          "id": null,
-          "url": null
+          "id": "78343/APP/2025/719",
+          "url": "https://planning.hillingdon.gov.uk/OcellaWeb/planningDetails?reference=78343/APP/2025/719"
         },
-        "summary": "£2.5bn expansion of Colt DCS's Hayes campus approved by Hillingdon: three new hyperscale data centres plus an Innovation Hub, adding about 97 MW of IT power and taking the campus to about 160 MW. Construction expected to start mid-2026 with the first building (London 6) live early 2029. The existing campus (about 63 MW) is mapped separately as operating. Held at proposed until a lasting Hillingdon Public Access URL is linked.",
+        "summary": "Hybrid permission 78343/APP/2025/719, approved by Hillingdon (decision date 29 October 2025), for a four-phase data centre campus on the former Hayes Bridge Retail Park and Heathrow Interchange, Uxbridge Road, Hayes UB4 0RH: full permission for the first data centre building and outline permission for further data centre buildings and an Innovation Hub. Colt says the £2.5bn expansion adds about 97 MW of IT power and takes the Hayes campus to about 160 MW, with the first new building (London 6) live in early 2029. Hillingdon's planning committee approved enabling works in June 2026 (reported). The existing campus (about 63 MW) is mapped separately as operating. Pin at the application postcode (approximate).",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -5539,9 +5813,19 @@
         "operator_response": null,
         "timeline": [
           {
+            "date": "2025-10-29",
+            "event": "Hillingdon decision: hybrid application 78343/APP/2025/719 approved",
+            "source": "https://planning.hillingdon.gov.uk/OcellaWeb/planningDetails?reference=78343/APP/2025/719"
+          },
+          {
             "date": "2025-11",
-            "event": "Hillingdon approves £2.5bn expansion (+97 MW, three hyperscale DCs + Innovation Hub)",
+            "event": "Colt announces the approved £2.5bn expansion (+97 MW, three hyperscale data centres and an Innovation Hub)",
             "source": "https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2025/11/colt-dcs-london-hayes-expansion"
+          },
+          {
+            "date": "2026-06",
+            "event": "Hillingdon planning committee approves enabling works (site clearance, ground works, temporary substation) ahead of the main build (reported 10 Jun 2026)",
+            "source": "https://ukpropertyforums.com/hillingdon-approves-data-centre-enabling-works/"
           }
         ],
         "controversies": [],
@@ -5550,9 +5834,19 @@
             "label": "Colt DCS: £2.5bn West London Hayes expansion",
             "url": "https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2025/11/colt-dcs-london-hayes-expansion",
             "archived": "https://web.archive.org/web/20260309021908/https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2025/11/colt-dcs-london-hayes-expansion"
+          },
+          {
+            "label": "Hillingdon planning: 78343/APP/2025/719 (live application page)",
+            "url": "https://planning.hillingdon.gov.uk/OcellaWeb/planningDetails?reference=78343/APP/2025/719",
+            "archived": null
+          },
+          {
+            "label": "UK Property Forums: Hillingdon approves data centre enabling works (10 Jun 2026)",
+            "url": "https://ukpropertyforums.com/hillingdon-approves-data-centre-enabling-works/",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-10-05",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -5690,7 +5984,7 @@
             "archived": "https://web.archive.org/web/20260414183745/https://www.netwise.co.uk/data-centres/london-central/"
           }
         ],
-        "last_reviewed": "2026-07-24",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "closed"
       }
     },
@@ -5714,8 +6008,8 @@
           "id": null,
           "url": null
         },
-        "operational_reality": "consented",
-        "summary": "Third Global Switch data centre on the Docklands campus. Operator reports full planning approval; it will deliver about 40 MW of IT power across roughly 27,000 m². Held at proposed until a lasting Tower Hamlets Public Access URL is linked; location pin is approximate.",
+        "operational_reality": "under_construction",
+        "summary": "Third Global Switch data centre on the Docklands campus. Global Switch reports full planning approval (February 2024) for a five-floor building of about 27,000 m² delivering about 40 MW of IT power, raised from an initial 30 MW design. The project's cost consultant reports construction progressing, with completion in 2029. Held at proposed until a lasting Tower Hamlets Public Access URL is linked; location pin is approximate.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": {
@@ -5752,6 +6046,11 @@
             "date": "2025",
             "event": "Global Switch reports full planning approval for its third London data centre (London South)",
             "source": "https://www.globalswitch.com/announcement/global-switch-receives-full-planning-approval-for-its-third-london-data-centre/"
+          },
+          {
+            "date": "2026",
+            "event": "Construction progressing on schedule; completion 2029 (Gardiner & Theobald project page)",
+            "source": "https://www.gardiner.com/projects/london-south"
           }
         ],
         "controversies": [],
@@ -5760,9 +6059,14 @@
             "label": "Global Switch: full planning approval for third London data centre",
             "url": "https://www.globalswitch.com/announcement/global-switch-receives-full-planning-approval-for-its-third-london-data-centre/",
             "archived": null
+          },
+          {
+            "label": "Gardiner & Theobald: London South project (completion 2029)",
+            "url": "https://www.gardiner.com/projects/london-south",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-07-25"
+        "last_reviewed": "2026-11-12"
       }
     },
     {
@@ -5785,7 +6089,7 @@
           "id": "253874FUL",
           "url": "https://pam.ealing.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=T42GBOJM0KW00"
         },
-        "summary": "Hyperscale data centre (Sui Generis) with ancillary offices, affordable workspace / training centre, substation, access, parking and landscaping on the vacant former Honey Monster / Quaker Oats food factory, Bridge Road, Southall UB2 4AE (about 6.8 ha; factory demolished 2022; scheme about 52,000 m²). Application 253874FUL was validated 3 Oct 2025; Ealing planning committee resolved to grant on 15 July 2026, subject to a s106 delivering about £17.8m in contributions. The council portal still shows the application as 'Pending Consideration' (no decision notice issued), so it is mapped as in_planning against the live Ealing Public Access page; operator has not disclosed a clean MW figure.",
+        "summary": "Hyperscale data centre (Sui Generis) with ancillary offices, affordable workspace / training centre, substation, access, parking and landscaping on the vacant former Honey Monster / Quaker Oats food factory, Bridge Road, Southall UB2 4AE (about 6.8 ha; factory demolished 2022; scheme about 52,000 m²). Application 253874FUL was validated 3 Oct 2025; Ealing planning committee resolved to grant on 15 July 2026, subject to a s106 delivering about £17.8m in contributions. On 12 November 2026 the Ealing portal showed 'Awaiting Legal Agreement', with a draft decision dated 2 September 2026, so no final decision notice has been issued and the site stays in_planning against the live Ealing Public Access page. CyrusOne hopes to start work in early 2027 and open by 2030; the council says power will not come from the existing local grid. No clean MW figure has been disclosed.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -5808,7 +6112,25 @@
         },
         "grid_connection": null,
         "cooling": null,
-        "claims_on_record": [],
+        "claims_on_record": [
+          {
+            "claim": "Work to get underway at the beginning of 2027, with the campus open by 2030",
+            "made_by": "CyrusOne (reported)",
+            "date": "2026-07-21",
+            "deadline": "2027",
+            "status": "unverified",
+            "source": "https://datacentrereview.com/2026/07/cyrusone-data-centre-approved-in-southall-amid-london-grid-concerns/",
+            "archived": null
+          },
+          {
+            "claim": "Electricity capacity will not be coming from the existing local grid",
+            "made_by": "Ealing Council spokesperson (reported)",
+            "date": "2026-07-21",
+            "status": "unverified",
+            "source": "https://datacentrereview.com/2026/07/cyrusone-data-centre-approved-in-southall-amid-london-grid-concerns/",
+            "archived": null
+          }
+        ],
         "operator_response": null,
         "timeline": [
           {
@@ -5820,6 +6142,11 @@
             "date": "2026-07-15",
             "event": "Ealing planning committee resolves to grant (253874FUL), subject to s106 (~£17.8m)",
             "source": "https://ealing.moderngov.co.uk/documents/s26379/01%20-%20Former%20Honey%20Monster%20Food%20Factory%20Southall%20UB2%204AE%20-%20253874FUL%20-%20CHNEE.pdf"
+          },
+          {
+            "date": "2026-09-02",
+            "event": "Ealing portal records a draft decision awaiting the s106 legal agreement ('Awaiting Legal Agreement')",
+            "source": "https://pam.ealing.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=T42GBOJM0KW00"
           }
         ],
         "controversies": [
@@ -5849,9 +6176,14 @@
             "label": "Architects' Journal: Apt's hyperscale Southall data centre approved",
             "url": "https://www.architectsjournal.co.uk/news/apts-hyperscale-southall-data-centre-approved",
             "archived": null
+          },
+          {
+            "label": "Data Centre Review: CyrusOne data centre approved in Southall (21 Jul 2026)",
+            "url": "https://datacentrereview.com/2026/07/cyrusone-data-centre-approved-in-southall-amid-london-grid-concerns/",
+            "archived": null
           }
         ],
-        "last_reviewed": "2026-08-07",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -5935,7 +6267,7 @@
             "archived": null
           }
         ],
-        "last_reviewed": "2026-08-07",
+        "last_reviewed": "2026-11-12",
         "operational_reality": "consented"
       }
     },
@@ -6312,7 +6644,7 @@
             "archived": null
           }
         ],
-        "last_reviewed": "2026-08-09",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
         "operational_reality": "operating"
       }
@@ -6337,7 +6669,7 @@
           "id": null,
           "url": null
         },
-        "summary": "New five-storey ~15,100 m² data centre at 9–13 Banbury Avenue, Slough Trading Estate (adjacent to the existing LD7 building), on a site of just under a hectare. Slough Borough Council granted detailed approval in May 2024; the scheme is about 30 MW (two data halls per floor, 13× 2.8 MW standby generators). Construction ran from Dec 2024 with completion reported for ~Sept 2026. Held at proposed with operational_reality under_construction until a lasting Slough Public Access URL is linked (Slough's portal is currently unreachable). Part of the Equinix Slough campus.",
+        "summary": "New five-storey ~15,100 m² data centre at 9–13 Banbury Avenue, Slough Trading Estate (adjacent to the existing LD7 building), on a site of just under a hectare. Slough Borough Council granted detailed approval in May 2024; the scheme is about 30 MW (two data halls per floor, 13× 2.8 MW standby generators). Construction started in December 2024 with completion reported for about September 2026; no opening had been announced by 12 November 2026. Held at proposed with operational_reality under_construction until a lasting Slough Public Access URL is linked (Slough's portal is currently unreachable). Part of the Equinix Slough campus.",
         "power": {
           "grid_connection_mw": null,
           "it_load_mw": null,
@@ -6394,8 +6726,470 @@
             "archived": null
           }
         ],
-        "last_reviewed": "2026-08-09",
+        "last_reviewed": "2026-11-12",
         "part_of": "equinix-slough-campus",
+        "operational_reality": "under_construction"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.50821,
+          51.5139
+        ]
+      },
+      "properties": {
+        "id": "aws-ridgeway-iver",
+        "name": "Amazon (AWS) Ridgeway data centre (Iver)",
+        "operator": "Amazon Data Services UK Limited",
+        "status": "proposed",
+        "local_authority": "Buckinghamshire Council",
+        "corridor": "west",
+        "planning_ref": {
+          "id": "PL/25/4351/FA",
+          "url": null
+        },
+        "summary": "Full application PL/25/4351/FA by Amazon Data Services UK to demolish the Ridgeway Distribution Centre (17 industrial and warehouse units) at The Ridgeway, Iver, and build a hyperscale data centre of about 30,525 m² on a 7.3-hectare site beside the Colne Valley Regional Park. Buckinghamshire councillors approved it on 28 September 2026, subject to conditions and a legal agreement (reported). The scheme has 27 backup generators, designed to run mainly on HVO with diesel as backup, and the site lies within an air quality management area; a reported £600,382 contribution covers air-quality measures and generator emissions monitoring. No MW figure has been published. Held at proposed until the decision notice and a lasting Buckinghamshire portal page are linked. Distinct from Greystoke Woodlands Park, CorScale Court Lane and SEGRO Thorney, also in Iver.",
+        "power": {
+          "grid_connection_mw": null,
+          "it_load_mw": null,
+          "phase_1_mw": null,
+          "max_proposed_mw": null
+        },
+        "water_litres_pa": null,
+        "land": {
+          "acres": {
+            "value": 18.0,
+            "unit": "acres",
+            "basis": "stated",
+            "source": "Planning Geek / IVRA: 7.3-hectare site (about 18.0 acres)",
+            "page": null,
+            "archived": null
+          },
+          "previous_use": "Ridgeway Distribution Centre (17 industrial and warehouse units)",
+          "land_type": "industrial_active",
+          "alc_grades": null
+        },
+        "grid_connection": null,
+        "cooling": {
+          "claim": "Outside air and direct evaporative cooling for much of the year, adiabatic cooling in hotter periods; rainwater preferred, with mains water as backup (developer material, reported)",
+          "basis": "stated",
+          "source": "https://www.planninggeek.co.uk/2026/iver-amazon-data-centre/"
+        },
+        "claims_on_record": [
+          {
+            "claim": "Backup generators designed to run on hydrotreated vegetable oil (HVO) as the main fuel, with diesel as backup",
+            "made_by": "Amazon Data Services UK (developer material, reported)",
+            "date": "2026-09",
+            "status": "unverified",
+            "source": "https://www.planninggeek.co.uk/2026/iver-amazon-data-centre/",
+            "archived": null
+          }
+        ],
+        "operator_response": null,
+        "timeline": [
+          {
+            "date": "2026-08-13",
+            "event": "Environment Agency consultation opens on the generator permit EPR/TP3621MM/A001 (to 11 Sep 2026)",
+            "source": "https://www.ivra.org.uk/PlanningApplications/ridgeway-distribution-centre-amazon/"
+          },
+          {
+            "date": "2026-09-28",
+            "event": "Buckinghamshire councillors approve PL/25/4351/FA, subject to conditions and a legal agreement (reported)",
+            "source": "https://www.planninggeek.co.uk/2026/iver-amazon-data-centre/"
+          }
+        ],
+        "controversies": [
+          {
+            "summary": "Objections on air quality (the site is in an air quality management area), traffic, and walking routes including the canal path",
+            "source": "https://www.planninggeek.co.uk/2026/iver-amazon-data-centre/",
+            "label": "procedural"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Planning Geek: Iver Amazon data centre (Ridgeway)",
+            "url": "https://www.planninggeek.co.uk/2026/iver-amazon-data-centre/",
+            "archived": null
+          },
+          {
+            "label": "Iver Village Residents Association: Ridgeway Distribution Centre (AWS)",
+            "url": "https://www.ivra.org.uk/PlanningApplications/ridgeway-distribution-centre-amazon/",
+            "archived": null
+          },
+          {
+            "label": "Environment Agency: SL0 9JQ Amazon Data Services UK permit consultation (EPR/TP3621MM/A001)",
+            "url": "https://consult.environment-agency.gov.uk/psc/sl0-9jq-amazon-data-services-uk-limited/",
+            "archived": null
+          }
+        ],
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "consented"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.40764,
+          51.47308
+        ]
+      },
+      "properties": {
+        "id": "heathrow-estate-cranford",
+        "name": "Heathrow Estate data centre (Silver Jubilee Way, Cranford)",
+        "operator": "Brixton (Heathrow Estate) Ltd, linked to Kennedy Wilson (no operator named)",
+        "status": "proposed",
+        "local_authority": "London Borough of Hounslow",
+        "corridor": "west",
+        "planning_ref": {
+          "id": "P/2025/3669",
+          "url": null
+        },
+        "summary": "Outline application P/2025/3669 to demolish and redevelop the Haslemere Heathrow Estate, Silver Jubilee Way, Cranford TW4 6NF, a 12.2-acre brownfield industrial estate, with up to 50,000 m² of data centre floorspace and small business workspace. Hounslow's planning committee approved it on 6 August 2026; it still needs the Mayor of London's Stage 2 sign-off. Reported figures: 48 MW of IT load needing 64 MW of power at a target PUE of 1.35, through an 80 MVA connection from the Laleham Grid Supply Point outside the borough. The applicant says it is not a data centre operator; an operator would come forward at reserved matters. Held at proposed until a lasting Hounslow portal page is linked.",
+        "power": {
+          "grid_connection_mw": {
+            "value": 80,
+            "unit": "MVA",
+            "basis": "stated",
+            "source": "City AM: an 80MVA grid connection through the Laleham Grid Supply Point",
+            "page": null,
+            "archived": null
+          },
+          "it_load_mw": {
+            "value": 48,
+            "unit": "MW",
+            "basis": "stated",
+            "source": "Baxtel, 14 Aug 2026: expected to require 64MW of power and provide 48MW of IT capacity, with a target PUE of 1.35",
+            "page": null,
+            "archived": null
+          },
+          "phase_1_mw": null,
+          "max_proposed_mw": {
+            "value": 48,
+            "unit": "MW",
+            "basis": "stated",
+            "source": "48 MW IT capacity (Baxtel, 14 Aug 2026; 64 MW total power at PUE 1.35)",
+            "page": null,
+            "archived": null
+          }
+        },
+        "water_litres_pa": null,
+        "land": {
+          "acres": {
+            "value": 12.2,
+            "unit": "acres",
+            "basis": "stated",
+            "source": "City AM: 12.2-acre brownfield site at the Haslemere Heathrow Estate",
+            "page": null,
+            "archived": null
+          },
+          "previous_use": "Haslemere Heathrow Estate industrial and warehouse units",
+          "land_type": "brownfield",
+          "alc_grades": null
+        },
+        "grid_connection": {
+          "summary": "80 MVA high-capacity connection through the Laleham Grid Supply Point, outside the borough.",
+          "new_substation": null,
+          "overhead_line_upgrades": null,
+          "basis": "stated",
+          "source": "https://cityam.com/ofgem-warns-on-grid-squeeze-after-heathrow-data-centre-approved"
+        },
+        "cooling": null,
+        "claims_on_record": [
+          {
+            "claim": "Target PUE of 1.35 (64 MW of power for 48 MW of IT load)",
+            "made_by": "Applicant (reported from planning material)",
+            "date": "2026-08",
+            "status": "unverified",
+            "source": "https://baxtel.com/news/data-center-of-up-to-50-000-sqm-approved-for-construction-in-west-london-uk",
+            "archived": null
+          }
+        ],
+        "operator_response": null,
+        "timeline": [
+          {
+            "date": "2026-08-06",
+            "event": "Hounslow planning committee approves outline application P/2025/3669",
+            "source": "https://www.heathrowestatedatacentre.co.uk/"
+          }
+        ],
+        "controversies": [
+          {
+            "summary": "The GLA warned the scheme did not fully comply with the London Plan, citing transport concerns and high water and energy use",
+            "source": "https://cityam.com/ofgem-warns-on-grid-squeeze-after-heathrow-data-centre-approved",
+            "label": "procedural"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Heathrow Estate data centre: project website (Brixton)",
+            "url": "https://www.heathrowestatedatacentre.co.uk/",
+            "archived": null
+          },
+          {
+            "label": "City AM: Ofgem warns on grid squeeze after Heathrow data centre approved (14 Aug 2026)",
+            "url": "https://cityam.com/ofgem-warns-on-grid-squeeze-after-heathrow-data-centre-approved",
+            "archived": null
+          },
+          {
+            "label": "Baxtel: data centre of up to 50,000 m² approved in west London (14 Aug 2026)",
+            "url": "https://baxtel.com/news/data-center-of-up-to-50-000-sqm-approved-for-construction-in-west-london-uk",
+            "archived": null
+          }
+        ],
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "consented"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.61924,
+          51.51509
+        ]
+      },
+      "properties": {
+        "id": "segro-bath-road-slough",
+        "name": "SEGRO Bath Road data centres (200 and 210 Bath Road, Slough)",
+        "operator": "SEGRO (no occupier announced)",
+        "status": "proposed",
+        "local_authority": "Slough Borough Council",
+        "corridor": "west",
+        "planning_ref": {
+          "id": "P/20367/001",
+          "url": null
+        },
+        "summary": "Hybrid application P/20367/001 by SEGRO to replace six vacant office buildings on Bath Road, Slough Trading Estate (former Unatrac, Ipsen, BlackBerry, UCB and Black & Decker offices) with two data centres: 200 Bath Road (about 324,306 sq ft, three storeys, approved in detail) and 210 Bath Road (about 534,966 sq ft, approved in outline with details to follow). Slough's planning committee approved it unanimously on 29 May 2024. The site is about 5.46 ha, and the air quality assessment modelled 53 standby diesel generators across the campus. No MW figure or occupier has been announced; third-party trackers list the buildings for about 2029 and 2030. One pin covers both buildings, placed at 200 Bath Road. Held at proposed until a lasting Slough Public Access page is linked.",
+        "power": {
+          "grid_connection_mw": null,
+          "it_load_mw": null,
+          "phase_1_mw": null,
+          "max_proposed_mw": null
+        },
+        "water_litres_pa": null,
+        "land": {
+          "acres": {
+            "value": 13.5,
+            "unit": "acres",
+            "basis": "stated",
+            "source": "Baxtel campus listing: 5.46 hectares (13.5 acres)",
+            "page": null,
+            "archived": null
+          },
+          "previous_use": "Six vacant office buildings on Bath Road (former Unatrac, Ipsen, BlackBerry, UCB and Black & Decker offices)",
+          "land_type": "brownfield",
+          "alc_grades": null
+        },
+        "grid_connection": null,
+        "cooling": null,
+        "claims_on_record": [],
+        "operator_response": null,
+        "timeline": [
+          {
+            "date": "2024-05-29",
+            "event": "Slough planning committee unanimously approves hybrid application P/20367/001 (200 Bath Road in detail, 210 Bath Road in outline)",
+            "source": "https://ukpropertyforums.com/major-data-centre-scheme-approved-for-bath-road-slough/"
+          }
+        ],
+        "controversies": [],
+        "sources": [
+          {
+            "label": "UK Property Forums: major data centre scheme approved for Bath Road, Slough (3 Jun 2024)",
+            "url": "https://ukpropertyforums.com/major-data-centre-scheme-approved-for-bath-road-slough/",
+            "archived": null
+          },
+          {
+            "label": "Baxtel: SEGRO Bath Road campus (P/20367/001)",
+            "url": "https://baxtel.com/campus/segro-bath-road-campus",
+            "archived": null
+          }
+        ],
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "consented"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0334,
+          51.49221
+        ]
+      },
+      "properties": {
+        "id": "charlton-stone-foundries",
+        "name": "Charlton data centre (Stone Foundries and VIP Industrial Estate)",
+        "operator": "Greater London Industrial (Patrizia and Kingston Space Property joint venture)",
+        "status": "proposed",
+        "local_authority": "Royal Borough of Greenwich",
+        "corridor": "east",
+        "planning_ref": {
+          "id": "26/2370/EIA",
+          "url": null
+        },
+        "summary": "Proposed data centre on land including the former Stone Foundries site at 669A Woolwich Road and the VIP Industrial Estate, off Anchor and Hope Lane, Charlton Riverside. In August 2026 the developer asked Greenwich for an EIA scoping opinion (26/2370/EIA); no planning application has been made yet. Reported figures: up to 180 MW on a 6.9-hectare data centre plot, about 70,325 m² of data centre floorspace within a 100,000 m² filing that also covers a substation and mixed-use space, and about US$1.4bn of investment. The developer describes a 'dry' cooling system that reuses water. Two locally listed buildings would be demolished. A full application is expected in the coming months.",
+        "power": {
+          "grid_connection_mw": null,
+          "it_load_mw": null,
+          "phase_1_mw": null,
+          "max_proposed_mw": {
+            "value": 180,
+            "unit": "MW",
+            "basis": "stated",
+            "source": "DCD, 19 Aug 2026: the 6.9-hectare data center development could total 180MW",
+            "page": null,
+            "archived": null
+          }
+        },
+        "water_litres_pa": null,
+        "land": {
+          "acres": {
+            "value": 17.1,
+            "unit": "acres",
+            "basis": "stated",
+            "source": "DCD: 6.9-hectare data centre development (about 17.1 acres)",
+            "page": null,
+            "archived": null
+          },
+          "previous_use": "Stone Foundries (669A Woolwich Road) and VIP Industrial Estate",
+          "land_type": "industrial_active",
+          "alc_grades": null
+        },
+        "grid_connection": null,
+        "cooling": {
+          "claim": "'Dry' cooling system that reuses water rather than continually drawing fresh supplies from the mains",
+          "basis": "stated",
+          "source": "https://greenwichwire.co.uk/2026/08/18/charlton-data-centre-gli-stone-foundries/"
+        },
+        "claims_on_record": [
+          {
+            "claim": "Work could start in 2028 and finish in 2033",
+            "made_by": "Developer (reported)",
+            "date": "2026-08-18",
+            "status": "unverified",
+            "source": "https://greenwichwire.co.uk/2026/08/18/charlton-data-centre-gli-stone-foundries/",
+            "archived": null
+          }
+        ],
+        "operator_response": null,
+        "timeline": [
+          {
+            "date": "2026-08",
+            "event": "EIA scoping opinion request 26/2370/EIA lodged with the Royal Borough of Greenwich",
+            "source": "https://www.datacenterdynamics.com/en/news/plans-filed-for-180mw-data-center-development-in-east-london-uk/"
+          }
+        ],
+        "controversies": [
+          {
+            "summary": "The scheme would demolish two locally listed buildings at the Stone Foundries site (the Odeon building and the laboratory building)",
+            "source": "https://greenwichwire.co.uk/2026/08/18/charlton-data-centre-gli-stone-foundries/",
+            "label": "reporting"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Greenwich Wire: Charlton data centre plans (18 Aug 2026)",
+            "url": "https://greenwichwire.co.uk/2026/08/18/charlton-data-centre-gli-stone-foundries/",
+            "archived": null
+          },
+          {
+            "label": "DCD: plans filed for 180MW data center development in east London (19 Aug 2026)",
+            "url": "https://www.datacenterdynamics.com/en/news/plans-filed-for-180mw-data-center-development-in-east-london-uk/",
+            "archived": null
+          },
+          {
+            "label": "Authority Intelligence: London Data Centre Outlook, September 2026 (cites 26/2370/EIA)",
+            "url": "https://www.authority.inc/intelligence/indexes/london-data-centre-planning-approvals",
+            "archived": null
+          }
+        ],
+        "last_reviewed": "2026-11-12",
+        "operational_reality": "pipeline"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2642,
+          51.5284
+        ]
+      },
+      "properties": {
+        "id": "vantage-lhr12-powergate",
+        "name": "Vantage London I, second building (LHR12, North Acton)",
+        "operator": "Vantage Data Centers",
+        "status": "proposed",
+        "local_authority": "London Borough of Ealing",
+        "corridor": "west",
+        "planning_ref": {
+          "id": null,
+          "url": null
+        },
+        "summary": "Second of two buildings on Vantage's London I campus (PowerGate / North Acton). Vantage's September 2025 release gives 55 MW for the campus once development completes; the first building is complete and mapped separately. This record carries the other half (27.5 MW) as an estimate, since no per-building figure is published. Held at proposed with operational_reality under_construction. Pin nudged from the first building.",
+        "power": {
+          "grid_connection_mw": null,
+          "it_load_mw": {
+            "value": 27.5,
+            "unit": "MW",
+            "basis": "estimated",
+            "source": "Half of Vantage's stated 55 MW for the two-building London I campus (no per-building figure published)",
+            "page": null,
+            "archived": null
+          },
+          "phase_1_mw": null,
+          "max_proposed_mw": {
+            "value": 27.5,
+            "unit": "MW",
+            "basis": "estimated",
+            "source": "Half of Vantage's stated 55 MW for the two-building London I campus (no per-building figure published)",
+            "page": null,
+            "archived": null
+          }
+        },
+        "water_litres_pa": {
+          "value": 0,
+          "unit": "litres/year",
+          "basis": "stated",
+          "source": "Vantage operator standard: air-cooled chillers, closed-loop with water-side economisation, 'virtually no water for cooling'. London-specific figure not published; on-site cooling water only, indirect water at power generation not counted; not independently verified.",
+          "page": null,
+          "archived": null
+        },
+        "land": {
+          "acres": {
+            "value": 5,
+            "unit": "acres",
+            "basis": "stated",
+            "source": "Vantage LHR1: campus on five acres (two hectares)",
+            "page": null,
+            "archived": null
+          },
+          "previous_use": "PowerGate / North Acton industrial",
+          "land_type": "industrial_active",
+          "alc_grades": null
+        },
+        "grid_connection": null,
+        "cooling": null,
+        "claims_on_record": [],
+        "operator_response": null,
+        "timeline": [],
+        "controversies": [],
+        "sources": [
+          {
+            "label": "Vantage: LHR2 opening release (Sep 2025), with London I at 55 MW once complete",
+            "url": "https://vantage-dc.com/news/vantage-data-centers-announces-opening-of-second-london-campus-with-landmark-public-art-installation/",
+            "archived": null
+          }
+        ],
+        "last_reviewed": "2026-11-12",
         "operational_reality": "under_construction"
       }
     }

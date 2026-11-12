@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Weekly rebuild: the staleness banner is computed at build time, so without
+  # this it would only appear after the next data push.
+  schedule:
+    - cron: "0 6 * * 1"
 
 # Allow one concurrent deployment, cancelling in-progress runs for the same ref.
 concurrency:

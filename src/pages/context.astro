@@ -15,6 +15,13 @@ for (const f of getItemizedSites()) {
 }
 const londonGw = (londonMw / 1000).toFixed(1);
 
+// Operating records inside Greater London (boroughs plus OPDC), set beside the
+// GLA's own count of operational sites so readers can see the two use different rules.
+const GREATER_LONDON = /^(London Borough of|Royal Borough of|City of London|City of Westminster|Old Oak and Park Royal)/;
+const greaterLondonOperating = getItemizedSites().filter(
+  (f) => f.properties.operational_reality === "operating" && GREATER_LONDON.test(f.properties.local_authority),
+).length;
+
 /**
  * Scale comparison — cluster vs cluster, but still two different measurements.
  * London: total STATED build-out on this map (running + proposed).
@@ -76,6 +83,24 @@ const pct = (v: number, of: number) => (of > 0 ? (v / of) * 100 : 0);
         homes, while transmission upgrades remain necessary for the long term.
         (<a href="https://www.london.gov.uk/programmes-strategies/better-infrastructure/infrastructure-coordination/development-service/west-london-electricity-capacity-constraints">GLA West London constraints</a>;
         <a href="https://www.london.gov.uk/sites/default/files/2025-12/Planning%20Regeneration%20Committee%20-%20Energy%20Infrastructure%20Report%20FINAL.pdf">GLA Planning &amp; Regeneration Committee, Dec 2025</a>.)
+      </p>
+      <p class="mt-3">
+        <strong>London’s own count.</strong> A study for the Greater London Authority by Buro Happold counted
+        <strong>99</strong> operational data centre sites in Greater London and 26 in the planning pipeline
+        as of November 2025, with operational capacity of about <strong>1 GW</strong>. It found more than
+        8 GW of future data-centre capacity requests in the grid connection queue, nearly ten times current
+        operational levels, and new connection timelines of 7 to 13 years. Slough sits outside Greater
+        London, so it is not in those figures. This map pins {greaterLondonOperating} operating sites inside
+        Greater London. The two counts use different rules: the map leaves out small halls and server rooms
+        (<a href={`${base}/methodology#inclusion`}>what we include</a>).
+        (<a href="https://www.london.gov.uk/media/113018/download">Buro Happold for the GLA, “London’s Data Centre Future Growth Forecasts and Strategic Insights”, Dec 2025</a>.)
+      </p>
+      <p class="mt-3">
+        <strong>Queue rules.</strong> Ofgem is consulting on a refundable commitment fee and tougher milestones
+        for data centres that hold a place in the grid queue, warning that speculative schemes can delay
+        viable projects. Planning permission alone would not exempt a project. Across Great Britain, data
+        centre connection applications rose from 41 GW to 125 GW between November 2024 and June 2025.
+        (<a href="https://cityam.com/ofgem-warns-on-grid-squeeze-after-heathrow-data-centre-approved">City AM, Aug 2026</a>.)
       </p>
       <p class="mt-3">
         <strong>US.</strong> Northern Virginia’s “Data Center Alley” is the world’s densest cluster. Loudoun
@@ -198,6 +223,18 @@ const pct = (v: number, of: number) => (of > 0 ? (v / of) * 100 : 0);
         <a href={`${base}/site/digital-reef-east-havering`}>Digital Reef East Havering</a>.
         Brownfield-first is the usual mitigation in policy language; green-belt loss is decided case by
         case, often at appeal or by the Secretary of State.
+      </p>
+      <p class="mt-3" id="policy">
+        <strong>The rules are changing.</strong> The draft London Plan, published for consultation in July
+        2026, adds London’s first data-centre policy: new schemes would need coordinated heat recovery
+        informed by a waste-heat plan, electricity and water efficiency measures, and renewable generation
+        where feasible. It also makes data centres the only exception to its green-belt restriction, on grey
+        belt land (lower-quality or previously developed green belt)
+        (<a href="https://datacentrereview.com/2026/07/sadiq-khan-opens-londons-grey-belt-to-data-centre-development/">Data Centre Review, Jul 2026</a>).
+        Nationally, the government’s initial proposal for a National Policy Statement for data centres
+        (October 2026) lets the largest schemes ask to be decided by the Secretary of State as nationally
+        significant infrastructure, with an indicative threshold of 100 MW of rated IT load
+        (<a href="https://assets.publishing.service.gov.uk/media/6ae37e6183b993d8d93eb7d4/draft-national-policy-statement-for-data-centres.pdf">draft NPS, paragraphs 24 to 26</a>).
       </p>
       <p class="mt-3" id="land-question">
         <strong>The land question.</strong> Land is finite, and each consent decides what a parcel serves
