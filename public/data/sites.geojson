@@ -7192,6 +7192,270 @@
         "last_reviewed": "2026-11-12",
         "operational_reality": "under_construction"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.09096,
+          51.64649
+        ]
+      },
+      "properties": {
+        "id": "nscale-loughton",
+        "name": "Nscale Loughton AI campus (Langston Road)",
+        "operator": "Nscale",
+        "status": "approved",
+        "local_authority": "Epping Forest District Council",
+        "corridor": "north",
+        "planning_ref": {
+          "id": "EPF/0388/26",
+          "url": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register"
+        },
+        "summary": "Nscale's planned AI data centre on a former scaffolding yard off Langston Road, Loughton, beside the M11 (about 1.5 ha). Epping Forest District Council granted outline permission in June 2024 (EPF/1165/22) and in June 2026 approved a taller building of up to 31.5 m (EPF/0388/26) and its appearance and landscaping (EPF/0404/26), all under delegated powers. The planning documents describe two data halls of about 25 MW of IT load each, up to 50 MW, cooled mainly direct-to-chip with dry air coolers and no evaporative cooling; the Environment Agency notes the site could have up to 18 standby generators. Microsoft agreed in September 2025 to use 23,040 Nvidia GB300 GPUs here from early 2027, but UK Power Networks has reportedly told Nscale the grid cannot supply enough power until the early to mid 2030s, and Microsoft ended the agreement in October 2026. Nscale says it remains committed and is exploring other power sources. Pin placed at the site grid reference in the applicant's ground condition report.",
+        "power": {
+          "grid_connection_mw": {
+            "value": 90,
+            "unit": "MW",
+            "basis": "stated",
+            "source": "Requested, not yet available. Guardian, 24 Sep 2026: the site is seeking up to 90MW of capacity; Nscale, 13 Jan 2025: the ability to scale the power allocation up to 90MW",
+            "page": null,
+            "archived": null
+          },
+          "it_load_mw": {
+            "value": 50,
+            "unit": "MW",
+            "basis": "planning_doc",
+            "source": "EPF/0388/26 cover letter (20 Feb 2026): the design must 'support up to 50MW of AI and high-performance computing capacity'; the Environmental Sustainability Statement (24 Apr 2026) models a total IT load of approximately 25 MW per data hall, in two data halls",
+            "page": "Cover letter p. 1, p. 2 and p. 3; Environmental Sustainability Statement p. 3",
+            "archived": null
+          },
+          "phase_1_mw": null,
+          "max_proposed_mw": {
+            "value": 50,
+            "unit": "MW",
+            "basis": "planning_doc",
+            "source": "EPF/0388/26 cover letter: up to 50MW of AI and high-performance computing capacity in two data halls, the scheme now consented. Nscale's expansion to 90MW is a claim, not part of the consent",
+            "page": "Cover letter p. 2 and p. 3",
+            "archived": null
+          }
+        },
+        "water_litres_pa": {
+          "value": 1708200,
+          "unit": "litres/year",
+          "basis": "estimated",
+          "source": "Estimated by this map: the applicant's water usage effectiveness of 0.0039 m³ per MWh (EPF/0388/26 Environmental Sustainability Statement) times 50 MW of IT load running all year (438,000 MWh). The statement limits water use to humidification and domestic use (3,510 litres a day), with no evaporative cooling. On-site water only; water used in power generation is not counted.",
+          "page": "Environmental Sustainability Statement p. 2 and p. 3",
+          "archived": null
+        },
+        "land": {
+          "acres": {
+            "value": 3.7,
+            "unit": "acres",
+            "basis": "planning_doc",
+            "source": "EPF/1165/22 application form: site area 15,115 square metres (1.51 ha, about 3.7 acres)",
+            "page": "Application form p. 4",
+            "archived": null
+          },
+          "previous_use": "Scaffolding storage depot (Alandale Scaffolding) in the Langston Road employment area; still operating in March 2026 and cleared by Nscale by September 2026 (Guardian)",
+          "land_type": "industrial_active",
+          "alc_grades": null
+        },
+        "grid_connection": {
+          "summary": "Nscale is seeking up to 90 MW from UK Power Networks, which has reportedly told it the grid cannot supply enough power until the early to mid 2030s. UKPN would not comment on the project, but said many data centres connecting to its network are waiting for works on the national transmission network. The consented layout includes a dedicated on-site substation of about 977 m² (EPF/0388/26 cover letter, p. 2).",
+          "new_substation": true,
+          "overhead_line_upgrades": null,
+          "basis": "stated",
+          "source": "https://www.theguardian.com/technology/2026/sep/24/construction-largest-supercomputer-delayed"
+        },
+        "cooling": {
+          "claim": "Mostly direct-to-chip liquid cooling, with air cooling for the rest, served by closed-loop dry air coolers rather than evaporative cooling; the extra building height is for the airflow this needs (EPF/0388/26 Environmental Sustainability Statement p. 3 and Non-technical Summary p. 3)",
+          "basis": "planning_doc",
+          "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register"
+        },
+        "claims_on_record": [
+          {
+            "claim": "The site is scheduled to be live in Q4 2026, with 50MW of AI and HPC capacity and the ability to scale the power allocation up to 90MW",
+            "made_by": "Nscale",
+            "date": "2025-01-13",
+            "deadline": "2026",
+            "status": "no_longer_stated",
+            "source": "https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry",
+            "archived": "https://web.archive.org/web/20261106211409/https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry"
+          },
+          {
+            "claim": "Nscale has signed a contract to build the largest UK sovereign AI data centre in Loughton, Essex by 2026",
+            "made_by": "UK Government (AI Opportunities Action Plan announcement)",
+            "date": "2025-01-13",
+            "deadline": "2026",
+            "status": "unverified",
+            "source": "https://www.gov.uk/government/news/prime-minister-sets-out-blueprint-to-turbocharge-ai",
+            "archived": "https://web.archive.org/web/20261124040554/https://www.gov.uk/government/news/prime-minister-sets-out-blueprint-to-turbocharge-ai"
+          },
+          {
+            "claim": "With Microsoft: 50MW of AI capacity, scalable to 90MW, initially housing 23,040 NVIDIA GB300 GPUs delivered in Q1 of 2027; the UK's largest AI supercomputer when it goes live",
+            "made_by": "Nscale and Microsoft",
+            "date": "2025-09-16",
+            "deadline": "2027",
+            "status": "no_longer_stated",
+            "source": "https://www.nscale.com/press-releases/nscale-uk-ai-infrastructure-announcement",
+            "archived": "https://web.archive.org/web/20261113091428/https://www.nscale.com/press-releases/nscale-uk-ai-infrastructure-announcement"
+          },
+          {
+            "claim": "The site is scheduled to go live in Q1 2027",
+            "made_by": "KRL Planning for Nscale (EPF/0388/26 cover letter, p. 1)",
+            "date": "2026-02-20",
+            "deadline": "2027",
+            "status": "unverified",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          },
+          {
+            "claim": "Predicted PUE of 1.16 at full IT load (1.17 at half load), excluding office space",
+            "made_by": "Future-tech for the applicant (EPF/0388/26 Environmental Sustainability Statement, p. 3)",
+            "date": "2026-04-24",
+            "status": "unverified",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          },
+          {
+            "claim": "Water usage effectiveness of 0.0039 m³ per MWh with no evaporative cooling; water limited to humidification and about 3,510 litres a day of domestic use",
+            "made_by": "Future-tech for the applicant (EPF/0388/26 Environmental Sustainability Statement, p. 2 and p. 3)",
+            "date": "2026-04-24",
+            "status": "unverified",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          }
+        ],
+        "operator_response": {
+          "date": "2026-10-18",
+          "text": "Nscale told Reuters: \"Our relationship with Microsoft remains strong and long-term, and this unfortunate London-wide grid issue has no impact on our other contracts. We remain committed to both the Loughton project and the UK, and we are exploring alternative power sources for the site, as well as other expansion sites in the UK.\"",
+          "source": "https://www.reuters.com/business/media-telecom/microsoft-pulls-out-uk-data-center-deal-with-nscale-telegraph-reports-2026-10-18/"
+        },
+        "timeline": [
+          {
+            "date": "2024-06-12",
+            "event": "Outline permission EPF/1165/22 granted for a new data centre, renewing the lapsed 2019 consent (delegated decision; data centre consents on the site date back to 2007)",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0h8d000000NzLYAA0/epf116522?c__r=Arcus_BE_Public_Register"
+          },
+          {
+            "date": "2025-01-13",
+            "event": "Nscale announces it has bought the site for its first UK data centre, due live in Q4 2026",
+            "source": "https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry"
+          },
+          {
+            "date": "2025-09-16",
+            "event": "Nscale and Microsoft announce a commitment at Loughton: 23,040 NVIDIA GB300 GPUs delivered in Q1 2027",
+            "source": "https://www.nscale.com/press-releases/nscale-uk-ai-infrastructure-announcement"
+          },
+          {
+            "date": "2026-02",
+            "event": "Section 73 application EPF/0388/26 lodged to raise the building to up to 31.5 m (cover letter dated 20 February), with reserved matters EPF/0404/26 received on 25 February",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register"
+          },
+          {
+            "date": "2026-06-19",
+            "event": "Section 73 permission EPF/0388/26 granted for the taller building (delegated decision)",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register"
+          },
+          {
+            "date": "2026-06-25",
+            "event": "Reserved matters EPF/0404/26 (appearance and landscaping) approved",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GRbS6IAL/epf040426?c__r=Arcus_BE_Public_Register"
+          },
+          {
+            "date": "2026-07-14",
+            "event": "Reported that the 90 MW grid connection will not be ready for the planned 2027 opening, and that Nscale is in talks with Bloom Energy over solid oxide fuel cells as a stopgap",
+            "source": "https://datacentrereview.com/2026/07/nscales-2bn-essex-data-centre-hit-by-grid-delays/"
+          },
+          {
+            "date": "2026-09-24",
+            "event": "The Guardian reports UK Power Networks has told Nscale the grid cannot supply enough power until the early to mid 2030s; the scaffolding yard has been cleared",
+            "source": "https://www.theguardian.com/technology/2026/sep/24/construction-largest-supercomputer-delayed"
+          },
+          {
+            "date": "2026-10-18",
+            "event": "Microsoft ends its agreement to anchor the site (first reported by the Telegraph; Microsoft confirmed it to Reuters)",
+            "source": "https://www.reuters.com/business/media-telecom/microsoft-pulls-out-uk-data-center-deal-with-nscale-telegraph-reports-2026-10-18/"
+          }
+        ],
+        "controversies": [
+          {
+            "summary": "The opening was claimed for Q4 2026 (Nscale, January 2025) and then early 2027 (the Microsoft deal and the February 2026 planning cover letter), but UK Power Networks has reportedly told Nscale the grid cannot supply enough power until the early to mid 2030s, so the 2027 date will be missed.",
+            "source": "https://www.theguardian.com/technology/2026/sep/24/construction-largest-supercomputer-delayed",
+            "label": "reporting"
+          },
+          {
+            "summary": "Loughton Town Council, a ward councillor, residents and the council's urban design, conservation and Essex landscape advisers objected to raising the building from about 22 m to 31.5 m, and the town council asked for a new full application rather than a variation. Officers found harm in longer views from public footpaths but approved it under delegated powers, and said grid and water capacity are for infrastructure providers, not planning.",
+            "source": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register",
+            "label": "procedural"
+          },
+          {
+            "summary": "A residents' petition against the data centre had passed 2,000 signatures by July 2026, with the support of the local MP, Dr Neil Hudson (recorded in Loughton Town Council's planning minutes).",
+            "source": "https://www.loughton-tc.gov.uk/_UserFiles/Files/_Minutes/209753-5_Planning_Confirmed_Minutes_-_20_Jul_26.pdf"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Epping Forest planning register: EPF/0388/26 (section 73, granted 19 Jun 2026)",
+            "url": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          },
+          {
+            "label": "Epping Forest planning register: EPF/1165/22 (outline, granted 12 Jun 2024)",
+            "url": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0h8d000000NzLYAA0/epf116522?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          },
+          {
+            "label": "Epping Forest planning register: EPF/0404/26 (reserved matters, granted 25 Jun 2026)",
+            "url": "https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GRbS6IAL/epf040426?c__r=Arcus_BE_Public_Register",
+            "archived": null
+          },
+          {
+            "label": "Nscale: £2 billion UK investment and the Loughton site (13 Jan 2025)",
+            "url": "https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry",
+            "archived": "https://web.archive.org/web/20261106211409/https://www.nscale.com/press-releases/ai-hyperscaler-nscale-to-invest-gbp-2-billion-in-the-uk-data-centre-industry"
+          },
+          {
+            "label": "Nscale: UK AI infrastructure commitment with Microsoft, NVIDIA and OpenAI (16 Sep 2025)",
+            "url": "https://www.nscale.com/press-releases/nscale-uk-ai-infrastructure-announcement",
+            "archived": "https://web.archive.org/web/20261113091428/https://www.nscale.com/press-releases/nscale-uk-ai-infrastructure-announcement"
+          },
+          {
+            "label": "GOV.UK: Prime Minister sets out blueprint to turbocharge AI (13 Jan 2025)",
+            "url": "https://www.gov.uk/government/news/prime-minister-sets-out-blueprint-to-turbocharge-ai",
+            "archived": "https://web.archive.org/web/20261124040554/https://www.gov.uk/government/news/prime-minister-sets-out-blueprint-to-turbocharge-ai"
+          },
+          {
+            "label": "Data Centre Review: Nscale's £2bn Essex data centre hit by grid delays (14 Jul 2026)",
+            "url": "https://datacentrereview.com/2026/07/nscales-2bn-essex-data-centre-hit-by-grid-delays/",
+            "archived": "https://web.archive.org/web/20260915061023/https://datacentrereview.com/2026/07/nscales-2bn-essex-data-centre-hit-by-grid-delays/"
+          },
+          {
+            "label": "Guardian: Launch of UK's 'largest AI supercomputer' delayed by power supply problems (24 Sep 2026)",
+            "url": "https://www.theguardian.com/technology/2026/sep/24/construction-largest-supercomputer-delayed",
+            "archived": null
+          },
+          {
+            "label": "Reuters: Microsoft pulls out of UK Nscale data centre deal over power delay (18 Oct 2026)",
+            "url": "https://www.reuters.com/business/media-telecom/microsoft-pulls-out-uk-data-center-deal-with-nscale-telegraph-reports-2026-10-18/",
+            "archived": null
+          },
+          {
+            "label": "Network World: Microsoft exits UK AI data center project over electricity delays (21 Oct 2026)",
+            "url": "https://www.networkworld.com/article/4238599/microsoft-exits-uk-ai-data-center-project-over-electricity-delays.html",
+            "archived": "https://web.archive.org/web/20261117232012/https://www.networkworld.com/article/4238599/microsoft-exits-uk-ai-data-center-project-over-electricity-delays.html"
+          },
+          {
+            "label": "Loughton Town Council planning minutes, 20 Jul 2026 (petition and MP support)",
+            "url": "https://www.loughton-tc.gov.uk/_UserFiles/Files/_Minutes/209753-5_Planning_Confirmed_Minutes_-_20_Jul_26.pdf",
+            "archived": "https://web.archive.org/web/20261126131642/https://www.loughton-tc.gov.uk/_UserFiles/Files/_Minutes/209753-5_Planning_Confirmed_Minutes_-_20_Jul_26.pdf"
+          }
+        ],
+        "last_reviewed": "2026-12-07",
+        "operational_reality": "consented"
+      }
     }
   ]
 }

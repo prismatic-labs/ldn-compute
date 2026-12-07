@@ -2,7 +2,7 @@
 
 Public mirror: `/research` on the site.
 
-§3 protocol status for seed sites on the map (Greater London and M25 fringe). Seed data in `data/sites.geojson` is **not** a complete regional census until checklist items below are closed and further sites are verified. The map now holds **96** dossiers spanning west, east, north, south and inner fringes; Slough alone is still under-sampled at hall level. Campus aggregates that overlap building pins are flagged `role: "aggregate"` and excluded from the regional total **and from the map itself**: only their individual hall pins render, so the campus dossier exists as a data record and detail page but not as a marker (Equinix Slough, Kao Harlow, Telehouse Docklands).
+§3 protocol status for seed sites on the map (Greater London and M25 fringe). Seed data in `data/sites.geojson` is **not** a complete regional census until checklist items below are closed and further sites are verified. The map now holds **97** dossiers spanning west, east, north, south and inner fringes; Slough alone is still under-sampled at hall level. Campus aggregates that overlap building pins are flagged `role: "aggregate"` and excluded from the regional total **and from the map itself**: only their individual hall pins render, so the campus dossier exists as a data record and detail page but not as a marker (Equinix Slough, Kao Harlow, Telehouse Docklands).
 
 ## Hard rule
 
@@ -21,6 +21,7 @@ Planning-milestone statuses (`in_planning`, `approved`) need a `planning_ref.url
 | Abbots Langley (Bedmond Rd) | `3346061` | [GOV.UK](https://www.gov.uk/government/publications/recovered-appeal-land-off-bedmond-road-abbots-langley-ref-3346061-12-may-2025) | ~96 MW IT | `approved` |
 | CorScale Iver (Court Lane) | `3337981` | [GOV.UK](https://www.gov.uk/government/publications/recovered-appeal-court-lane-industrial-estate-court-lane-iver-ref-3337981-6-december-2024) | 140 MW | `approved` |
 | Greystoke Woodlands Park (Iver) | `3347353` | [SoS decision](https://www.slough.gov.uk/downloads/file/5111/cd-7-01-appeal-decision-relating-to-woodlands-park-landfill-site-dated-9-july-2025-reference-3347353-) | ~90 MW | `approved` — under judicial review; Govt conceded, quash expected |
+| Nscale Loughton (Langston Road) | `EPF/0388/26` | [Epping Forest](https://eppingforestdc.my.site.com/pr/s/planning-application/a0hTv00000GPT5fIAH/epf038826?c__r=Arcus_BE_Public_Register) | 50 MW IT | `approved`: s73 granted 19 Jun 2026 (outline EPF/1165/22, 12 Jun 2024; reserved matters EPF/0404/26, 25 Jun 2026); grid power reportedly not before the early to mid 2030s |
 | Colt DCS Hayes expansion | `78343/APP/2025/719` | [Hillingdon](https://planning.hillingdon.gov.uk/OcellaWeb/planningDetails?reference=78343/APP/2025/719) | +97 MW IT | `approved`: decision 29 Oct 2025 |
 | Bidder Street | `24/00088/FUL` | [Newham](https://pa.newham.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=S7B5SDJYHK500) | ~80 MW (stated) | `in_planning`: committee resolved to approve 15 Oct 2024; decision notice not yet checked |
 | Thurrock (Arena Essex) | `25/00573/OUT` | [Thurrock](https://regs.thurrock.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=SW5PMMQGMBJ00) | undisclosed | `in_planning`: awaiting decision (checked 12 Nov 2026) |
