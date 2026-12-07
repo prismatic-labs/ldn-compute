@@ -1,3 +1,12 @@
+## 2026-12-07: Nscale Loughton added
+
+- **New site: Nscale Loughton AI campus (Langston Road, Epping Forest)**, `approved` / `consented`, corridor `north` like the other Essex and Hertfordshire sites north of London (Kao Harlow, Google Waltham Cross, Equinix South Mimms). The status comes from the Epping Forest register: outline permission EPF/1165/22 granted 12 June 2024, section 73 EPF/0388/26 granted 19 June 2026 for a building raised from about 22 m to 31.5 m, and reserved matters EPF/0404/26 granted 25 June 2026, all as delegated decisions. Conditions that must be met before work starts were still being cleared in 2026, so the site is `consented`, not `under_construction`.
+- **Figures from the planning documents:** 50 MW of IT load in two data halls of about 25 MW each (cover letter and Environmental Sustainability Statement); site area 15,115 m², about 3.7 acres (application form); PUE 1.16 and water usage effectiveness 0.0039 m³ per MWh, logged as claims. Nscale's 90 MW is the power it is seeking from UK Power Networks, so it is recorded as a requested grid connection rather than the size of the site, following the Manor Farm rule (a planning-document IT load ahead of an operator headline figure).
+- **Water:** about 1.7 million litres a year, marked `estimated`: the applicant's water usage effectiveness times 50 MW running all year. It is the first water figure on the map worked out from a planning document rather than taken from a zero-water claim.
+- **Power and Microsoft:** UK Power Networks has reportedly told Nscale the grid cannot supply enough power until the early to mid 2030s (Guardian, 24 September 2026), against openings claimed for Q4 2026 and then early 2027. Microsoft ended its agreement for the site on 18 October 2026 (first reported by the Telegraph; confirmed to Reuters). Microsoft leaving does not change the planning status. Nscale's statement to Reuters is the operator response.
+- **Totals:** 93 sites (was 92); 3,390.1 MW disclosed (was 3,340.1); 923.3 acres (was 919.6); operating unchanged at 924.4 MW; building, consented or proposed 2,465.6 MW (was 2,415.6).
+- **Not archived:** the Guardian and Reuters pages have no Wayback snapshot yet, and the Epping Forest register pages only render in a browser, so a snapshot would be blank. The decision notices and officer reports were read from the register's document downloads.
+
 ## 2026-11-12: November review and full re-review (every record now checked within 38 days)
 
 ### Full re-review of the 70 records older than 90 days
